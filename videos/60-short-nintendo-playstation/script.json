@@ -1,0 +1,105 @@
+{
+  "topic": "Existió una Nintendo PlayStation: el prototipo de Sony y Nintendo encontrado en un desván se subastó por 360.000 dólares",
+  "title": "La consola que nunca existió… y se vendió por 360.000 $ #Shorts",
+  "description": "Antes de la PlayStation, Sony y Nintendo trabajaron juntas en una consola con lector de CD. Nintendo rompió el acuerdo en 1991, pero sobrevivió un prototipo: apareció en un desván en 2015 y en 2020 se subastó por 360.000 dólares.\n\nLa historia completa de la traición que creó la PlayStation, en el documental de TecnoHistoria.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "nintendo playstation",
+    "playstation",
+    "nintendo",
+    "sony",
+    "prototipo",
+    "historia de los videojuegos",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#PlayStation",
+    "#Nintendo",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Pagarías 360.000 dólares por una consola? 👇",
+  "sources": [
+    "https://kotaku.com/nintendo-play-station-sells-at-auction-for-360-000-1842154345",
+    "https://en.wikipedia.org/wiki/Super_NES_CD-ROM"
+  ],
+  "publish_at": "2026-12-23T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Giro",
+      "narration": "Existió una consola que era a la vez Nintendo y PlayStation. Y alguien la encontró en un desván.",
+      "visual_query": "retro console",
+      "card": {
+        "layout": "title",
+        "heading": "Nintendo PlayStation",
+        "items": [
+          "Existió de verdad"
+        ],
+        "icon": "🎮"
+      }
+    },
+    {
+      "section": "El origen",
+      "narration": "A principios de los noventa, Sony y Nintendo diseñaron juntas una consola con lector de CD. Se iba a llamar Play Station.",
+      "visual_query": "handshake",
+      "card": {
+        "layout": "number",
+        "heading": "1991",
+        "items": [
+          "Sony + Nintendo"
+        ],
+        "icon": "🤝"
+      }
+    },
+    {
+      "section": "La traición",
+      "narration": "Pero en 1991 Nintendo rompió el acuerdo en público y se fue con Philips. Sony decidió hacer su propia consola: la PlayStation que conoces.",
+      "visual_query": "PlayStation console",
+      "card": {
+        "layout": "title",
+        "heading": "La traición",
+        "items": [
+          "Y la venganza de Sony"
+        ],
+        "icon": "🗡️"
+      },
+      "photo": "PSX-Console-wController",
+      "photo_caption": "La primera PlayStation"
+    },
+    {
+      "section": "El hallazgo",
+      "narration": "Sobrevivió un prototipo. En 2015, el hijo de su dueño lo encontró en un desván. En 2020 se subastó por trescientos sesenta mil dólares.",
+      "visual_query": "auction",
+      "card": {
+        "layout": "number",
+        "heading": "360.000 $",
+        "items": [
+          "Subasta de 2020"
+        ],
+        "icon": "💰"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "La historia completa de la traición que creó la PlayStation, en el canal.",
+      "visual_query": "movie",
+      "card": {
+        "layout": "title",
+        "heading": "La historia completa",
+        "items": [
+          "En el canal"
+        ],
+        "icon": "🎬"
+      }
+    }
+  ],
+  "playlists": [
+    "historias"
+  ]
+}

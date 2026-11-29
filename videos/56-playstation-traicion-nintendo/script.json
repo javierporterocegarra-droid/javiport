@@ -1,0 +1,529 @@
+{
+  "topic": "Sony contra Nintendo: cómo la traición de Nintendo en 1991 creó la PlayStation",
+  "title": "Sony contra Nintendo: la traición que creó la PlayStation",
+  "description": "Sony contra Nintendo: la traición que creó la PlayStation. En junio de 1991, Sony presentó en Chicago su lector de CD para la Super Nintendo… y al día siguiente Nintendo anunció en la misma feria que trabajaría con Philips.\n\nEn este documental vemos cómo el ingeniero Ken Kutaragi unió a Sony y Nintendo, por qué Nintendo rompió el acuerdo, cómo Norio Ohga decidió que Sony haría su propia consola y cómo la PlayStation ganó: los gráficos 3D, los juegos en CD, el famoso «299 dólares» del E3 de 1995 y la llegada de Final Fantasy VII.\n\nAdemás, el prototipo de la «Nintendo PlayStation» encontrado en un desván y subastado por 360.000 dólares, y qué pasó con los juegos de Nintendo en el CD-i de Philips.\n\nSuscríbete a TecnoHistoria: un documental de historia de la tecnología cada martes.",
+  "tags": [
+    "playstation",
+    "sony",
+    "nintendo",
+    "historia de playstation",
+    "sony vs nintendo",
+    "ken kutaragi",
+    "snes cd",
+    "nintendo playstation",
+    "historia de los videojuegos",
+    "consolas",
+    "final fantasy vii",
+    "tecnohistoria",
+    "historia de la tecnología"
+  ],
+  "hashtags": [
+    "#PlayStation",
+    "#Nintendo",
+    "#TecnoHistoria"
+  ],
+  "thumbnail_text": "La traición",
+  "thumbnail_badge": "1991",
+  "thumbnail_icon": "🎮",
+  "thumbnail_photo": "PSX-Console-wController",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Eres de PlayStation, de Nintendo o de Xbox? ¿Cuál fue tu primera consola? 👇",
+  "playlists": [
+    "historias"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+    "https://www.videogameschronicle.com/features/psones-betrayal-and-revenge-story/",
+    "https://gamesbeat.com/the-story-behind-nintendos-betrayal-of-sony-and-how-it-created-its-fiercest-rival/",
+    "https://www.trustedreviews.com/opinion/the-story-of-the-snes-playstation-2934807",
+    "https://kotaku.com/nintendo-play-station-sells-at-auction-for-360-000-1842154345",
+    "https://www.gamesradar.com/phil-harrison-on-how-the-ps1-price-was-decided",
+    "https://www.neowin.net/news/a-quick-look-back-at-the-first-sony-playstation-which-launched-in-the-us-28-years-ago-today/",
+    "https://www.wikiwand.com/en/PlayStation_(console)",
+    "https://www.techradar.com/news/the-ultimate-console-war-how-sony-beat-nintendo-and-sega-at-their-own-game"
+  ],
+  "publish_at": "2026-12-22T18:00:00",
+  "tz": "Europe/Madrid",
+  "format": "long",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "Chicago, junio de 1991. En la mayor feria de electrónica de Estados Unidos, Sony presenta con orgullo su gran proyecto con Nintendo: un lector de CD para la Super Nintendo. Al día siguiente, en la misma feria, Nintendo sube al escenario y anuncia que trabajará con otra empresa. Con Philips. Sony se entera allí mismo, delante de todo el mundo.",
+      "visual_query": "electronics trade show",
+      "card": {
+        "layout": "title",
+        "heading": "La traición",
+        "items": [
+          "Chicago, 1991"
+        ],
+        "icon": "🎮"
+      },
+      "ai_video": "a crowded 1990s electronics trade show hall with people looking at a stage, bright lights, cinematic"
+    },
+    {
+      "section": "Gancho",
+      "narration": "Aquella humillación pública dio lugar a la consola que cambiaría los videojuegos para siempre, y que acabaría haciendo sombra a la propia Nintendo durante años. Se llamaba PlayStation.",
+      "visual_query": "PlayStation console",
+      "card": {
+        "layout": "number",
+        "heading": "102 millones",
+        "items": [
+          "PlayStation vendidas"
+        ],
+        "icon": "🕹️"
+      },
+      "photo": "PSX-Console-wController",
+      "photo_caption": "La primera PlayStation"
+    },
+    {
+      "section": "La pregunta",
+      "narration": "¿Cómo pasó Sony de ser el socio despreciado a dominar el mercado? ¿Y por qué Nintendo, la reina de las consolas, rompió un acuerdo que le convenía? Esta historia tiene orgullo, contratos y un ingeniero tozudo que se jugó su carrera.",
+      "visual_query": "chess pieces",
+      "card": {
+        "layout": "title",
+        "heading": "¿Por qué la traición?",
+        "items": [
+          "Y cómo acabó"
+        ],
+        "icon": "🤔"
+      }
+    },
+    {
+      "section": "La promesa",
+      "narration": "En este documental vas a ver cómo nació el acuerdo, por qué Nintendo lo rompió, cómo Sony se lanzó sola contra todo pronóstico y qué decisiones hicieron que la PlayStation ganara.",
+      "visual_query": "video game controller",
+      "card": {
+        "layout": "steps",
+        "heading": "Lo que vas a ver",
+        "items": [
+          "El acuerdo",
+          "La traición",
+          "La venganza"
+        ],
+        "icon": "🧭"
+      }
+    },
+    {
+      "section": "Contexto",
+      "narration": "Para entenderlo hay que volver a finales de los ochenta. Nintendo domina el mundo de los videojuegos con la NES y prepara su sucesora, la Super Nintendo. Sony es un gigante de la electrónica, del Walkman a los televisores, pero en videojuegos no pinta nada.",
+      "visual_query": "Super Nintendo",
+      "card": {
+        "layout": "bullets",
+        "heading": "Finales de los 80",
+        "items": [
+          "Nintendo reina",
+          "Sony: electrónica",
+          "Videojuegos: no pinta nada"
+        ],
+        "icon": "📺"
+      },
+      "photo": "SNES-Mod1-Console-Set",
+      "photo_caption": "La Super Nintendo"
+    },
+    {
+      "section": "Contexto",
+      "narration": "Dentro de Sony trabaja un ingeniero llamado Ken Kutaragi. Le apasionan los videojuegos y, casi a escondidas de sus jefes, diseña el chip de sonido de la Super Nintendo. Ese chip es el primer puente entre las dos empresas.",
+      "visual_query": "Ken Kutaragi",
+      "card": {
+        "layout": "quote",
+        "heading": "Ken Kutaragi",
+        "items": [
+          "El ingeniero tozudo"
+        ],
+        "icon": "🔊"
+      },
+      "photo": "Ken Kutaragi",
+      "photo_caption": "Ken Kutaragi"
+    },
+    {
+      "section": "Acto 1: el acuerdo",
+      "narration": "Kutaragi propone a Nintendo algo más ambicioso: un lector de CD para la Super Nintendo. Los cartuchos eran caros y guardaban poca información. Un CD podía almacenar muchísimo más, con música y vídeo de calidad.",
+      "visual_query": "compact disc",
+      "card": {
+        "layout": "bullets",
+        "heading": "Cartucho vs. CD",
+        "items": [
+          "Cartucho: caro y pequeño",
+          "CD: barato y enorme"
+        ],
+        "icon": "💿"
+      }
+    },
+    {
+      "section": "Acto 1: el acuerdo",
+      "narration": "Firmaron un acuerdo. Sony fabricaría el lector y crearía el formato de los discos. Y además podría sacar su propio aparato, una consola compatible con la Super Nintendo que también leyera CD. Ese aparato ya tenía nombre: Play Station.",
+      "visual_query": "contract signing",
+      "card": {
+        "layout": "steps",
+        "heading": "El acuerdo",
+        "items": [
+          "Sony hace el lector",
+          "Sony crea el formato",
+          "Sony saca su Play Station"
+        ],
+        "icon": "🤝"
+      }
+    },
+    {
+      "section": "Suscríbete",
+      "narration": "Si te gustan estas historias de rivalidades tecnológicas, suscríbete a TecnoHistoria. Cada martes hay un documental nuevo.",
+      "visual_query": "subscribe",
+      "card": {
+        "layout": "title",
+        "heading": "Suscríbete",
+        "items": [
+          "Un documental cada martes"
+        ],
+        "icon": "🔔"
+      }
+    },
+    {
+      "section": "Contexto",
+      "narration": "Para entender el miedo de Nintendo hay que saber cómo ganaba dinero. Con la NES había impuesto un sistema muy estricto: cualquier empresa que quisiera publicar un juego tenía que pasar por Nintendo, que fabricaba los cartuchos, aprobaba cada título y cobraba por cada copia.",
+      "visual_query": "game cartridges",
+      "card": {
+        "layout": "steps",
+        "heading": "El modelo de Nintendo",
+        "items": [
+          "Aprueba cada juego",
+          "Fabrica los cartuchos",
+          "Cobra por copia"
+        ],
+        "icon": "🔐"
+      }
+    },
+    {
+      "section": "Contexto",
+      "narration": "Ese control era la mina de oro de Nintendo. Y un formato nuevo, el CD, fabricado y gestionado por otra empresa, amenazaba con quitárselo.",
+      "visual_query": "gold coins",
+      "card": {
+        "layout": "title",
+        "heading": "La mina de oro",
+        "items": [
+          "El control de los juegos"
+        ],
+        "icon": "💰"
+      }
+    },
+    {
+      "section": "Acto 2: la traición",
+      "narration": "Pero en Nintendo, al revisar el contrato, alguien se dio cuenta de un detalle enorme: según cómo se interpretara, Sony podía quedarse con el control de los juegos en CD y del dinero que generaran. Para Nintendo, cuyo negocio se basaba en controlar qué juegos salían y cobrar por cada uno, era inaceptable.",
+      "visual_query": "legal document",
+      "card": {
+        "layout": "title",
+        "heading": "El detalle del contrato",
+        "items": [
+          "¿Quién controla los juegos?"
+        ],
+        "icon": "📜"
+      }
+    },
+    {
+      "section": "Acto 2: la traición",
+      "narration": "En lugar de renegociar en privado, Nintendo buscó en secreto otro socio: Philips. Y en la feria de Chicago de 1991, un día después de que Sony presentara su Play Station, Nintendo anunció su acuerdo con Philips. Sony se enteró a la vez que el público.",
+      "visual_query": "press conference",
+      "card": {
+        "layout": "quote",
+        "heading": "Un día después",
+        "items": [
+          "Chicago, 1991"
+        ],
+        "icon": "🗡️"
+      }
+    },
+    {
+      "section": "Acto 2: la traición",
+      "narration": "Fue una humillación pública para una empresa japonesa tan orgullosa como Sony. Y fue un error que Nintendo pagaría muy caro.",
+      "visual_query": "business people arguing",
+      "card": {
+        "layout": "title",
+        "heading": "Humillación pública",
+        "items": [
+          "Y un error caro"
+        ],
+        "icon": "😤"
+      }
+    },
+    {
+      "section": "Dato sorpresa",
+      "narration": "Y aquí está el dato sorpresa: aquella consola mixta llegó a fabricarse en prototipo. En 2015, el hijo de un hombre que la había comprado en una subasta de liquidación la encontró en un desván. En 2020 se subastó por trescientos sesenta mil dólares.",
+      "visual_query": "attic box",
+      "card": {
+        "layout": "number",
+        "heading": "360.000 $",
+        "items": [
+          "La Nintendo PlayStation (2020)"
+        ],
+        "icon": "📦"
+      }
+    },
+    {
+      "section": "Acto 2: la traición",
+      "narration": "Philips, por su parte, ya tenía su propio aparato multimedia con CD, el CD-i, que salió a la venta a finales de 1991. El lector de CD para la Super Nintendo, con unos u otros, nunca llegó a las tiendas.",
+      "visual_query": "cd drive",
+      "card": {
+        "layout": "title",
+        "heading": "El lector que nunca salió",
+        "items": [
+          "Ni con Sony ni con Philips"
+        ],
+        "icon": "🚫"
+      }
+    },
+    {
+      "section": "Acto 2: la decisión",
+      "narration": "Tras la traición, muchos en Sony querían olvidarse de los videojuegos. Era un negocio arriesgado, de juguetes, impropio de una empresa seria. Pero Kutaragi insistió, y el presidente de Sony, Norio Ohga, tomó la decisión: Sony haría su propia consola, sola.",
+      "visual_query": "Norio Ohga",
+      "card": {
+        "layout": "quote",
+        "heading": "«Lo haremos solos»",
+        "items": [
+          "Norio Ohga"
+        ],
+        "icon": "🔥"
+      },
+      "photo": "Norio Ohga",
+      "photo_caption": "Norio Ohga"
+    },
+    {
+      "section": "Acto 2: la decisión",
+      "narration": "Sony creó una nueva división, Sony Computer Entertainment, y apostó por algo que Nintendo y Sega aún no dominaban: los gráficos en tres dimensiones con polígonos, y los juegos en CD.",
+      "visual_query": "3d polygons",
+      "card": {
+        "layout": "bullets",
+        "heading": "La apuesta de Sony",
+        "items": [
+          "Gráficos 3D",
+          "Juegos en CD"
+        ],
+        "icon": "🧊"
+      }
+    },
+    {
+      "section": "Acto 3: el lanzamiento",
+      "narration": "El tres de diciembre de 1994, la PlayStation salió a la venta en Japón. Ya sin espacio en el nombre, y ya sin Nintendo. Competía con la Saturn de Sega, que había salido pocas semanas antes.",
+      "visual_query": "PlayStation console",
+      "card": {
+        "layout": "number",
+        "heading": "1994",
+        "items": [
+          "PlayStation en Japón"
+        ],
+        "icon": "🇯🇵"
+      },
+      "photo": "PlayStation-SCPH-1000-with-Controller",
+      "photo_caption": "La PlayStation original (1994)"
+    },
+    {
+      "section": "Acto 3: el lanzamiento",
+      "narration": "Las demostraciones técnicas dejaron a los desarrolladores con la boca abierta. Una de las más famosas mostraba la cabeza de un dinosaurio en tres dimensiones moviéndose en tiempo real. Para la época, parecía magia.",
+      "visual_query": "dinosaur 3d",
+      "card": {
+        "layout": "title",
+        "heading": "Una demo de dinosaurio",
+        "items": [
+          "3D en tiempo real"
+        ],
+        "icon": "🦖"
+      }
+    },
+    {
+      "section": "Acto 3: el lanzamiento",
+      "narration": "Sega cometió además un error en Estados Unidos: en ese mismo E3 anunció que la Saturn salía ya a la venta, por sorpresa, meses antes de lo previsto. Muchas tiendas que no la recibieron se enfadaron, y algunos desarrolladores no tenían juegos listos.",
+      "visual_query": "game store shelf",
+      "card": {
+        "layout": "bullets",
+        "heading": "El error de Sega",
+        "items": [
+          "Lanzamiento por sorpresa",
+          "Tiendas enfadadas",
+          "Pocos juegos"
+        ],
+        "icon": "😬"
+      }
+    },
+    {
+      "section": "Acto 3: el lanzamiento",
+      "narration": "El golpe maestro llegó en mayo de 1995, en la feria E3 de Los Ángeles. Sega acababa de anunciar que la Saturn costaría trescientos noventa y nueve dólares. Entonces el responsable de PlayStation en Estados Unidos, Steve Race, subió al escenario, dijo una sola cifra, doscientos noventa y nueve, y se fue.",
+      "visual_query": "conference stage spotlight",
+      "card": {
+        "layout": "number",
+        "heading": "299 $",
+        "items": [
+          "El discurso más corto"
+        ],
+        "icon": "🎤"
+      }
+    },
+    {
+      "section": "Acto 3: el lanzamiento",
+      "narration": "El público estalló en aplausos. La PlayStation salió en Estados Unidos el nueve de septiembre de 1995 a ese precio, cien dólares más barata que su rival.",
+      "visual_query": "price tag",
+      "card": {
+        "layout": "chart",
+        "heading": "Precio de lanzamiento en EE. UU.",
+        "items": [
+          "Saturn: 399 $",
+          "PlayStation: 299 $"
+        ],
+        "icon": "💲"
+      }
+    },
+    {
+      "section": "Acto 3: los juegos",
+      "narration": "Pero lo decisivo fueron los juegos. Hacer un juego en CD era mucho más barato que fabricar cartuchos, y Sony trató bien a los estudios externos. Muchos se pasaron a PlayStation.",
+      "visual_query": "game developers office",
+      "card": {
+        "layout": "title",
+        "heading": "Los estudios se pasan",
+        "items": [
+          "CD más barato que cartucho"
+        ],
+        "icon": "🎲"
+      }
+    },
+    {
+      "section": "Acto 3: los juegos",
+      "narration": "Y Sony también supo venderse a un público nuevo: jóvenes y adultos, no solo niños. Sus anuncios eran atrevidos, la consola llegó a discotecas y bares, y jugar empezó a verse como algo moderno. Juegos como Crash Bandicoot, Gran Turismo o Metal Gear Solid se convirtieron en emblemas de la consola.",
+      "visual_query": "racing game",
+      "card": {
+        "layout": "bullets",
+        "heading": "Los emblemas",
+        "items": [
+          "Crash Bandicoot",
+          "Gran Turismo",
+          "Metal Gear Solid"
+        ],
+        "icon": "🏎️"
+      }
+    },
+    {
+      "section": "Acto 3: los juegos",
+      "narration": "En 1997 llegó además el mando DualShock, con dos palancas analógicas y vibración. Su forma básica ha llegado casi intacta hasta los mandos de hoy.",
+      "visual_query": "DualShock controller",
+      "card": {
+        "layout": "title",
+        "heading": "1997: DualShock",
+        "items": [
+          "Palancas y vibración"
+        ],
+        "icon": "🎮"
+      },
+      "photo": "PlayStation-DualShock-Controller",
+      "photo_caption": "El mando DualShock"
+    },
+    {
+      "section": "Acto 3: los juegos",
+      "narration": "El golpe más simbólico fue Final Fantasy VII. La saga había nacido en consolas de Nintendo, pero su séptima parte necesitaba el espacio del CD para sus escenas de vídeo. En 1997 salió en PlayStation, en tres discos. Para Nintendo, que había apostado por seguir con cartuchos en su Nintendo 64, fue un golpe durísimo.",
+      "visual_query": "fantasy game",
+      "card": {
+        "layout": "bullets",
+        "heading": "Final Fantasy VII",
+        "items": [
+          "Saga de Nintendo",
+          "Necesitaba el CD",
+          "1997: en PlayStation"
+        ],
+        "icon": "⚔️"
+      }
+    },
+    {
+      "section": "Acto 3: el resultado",
+      "narration": "La PlayStation acabó vendiendo más de cien millones de unidades en todo el mundo, la primera consola en lograrlo. Y su sucesora, la PlayStation 2, se convirtió en la consola más vendida de la historia, con más de ciento cincuenta y cinco millones.",
+      "visual_query": "PlayStation 2",
+      "card": {
+        "layout": "chart",
+        "heading": "Consolas vendidas (millones)",
+        "items": [
+          "PlayStation: 102",
+          "PlayStation 2: 155"
+        ],
+        "icon": "🏆"
+      },
+      "photo": "PS2-Versions",
+      "photo_caption": "PlayStation 2"
+    },
+    {
+      "section": "Acto 3: el resultado",
+      "narration": "La PlayStation 2, lanzada en marzo de 2000 en Japón, tenía otra arma secreta: leía DVD. En muchos hogares, comprar una PS2 salía más barato que un buen reproductor de DVD, y eso disparó sus ventas.",
+      "visual_query": "dvd player",
+      "card": {
+        "layout": "title",
+        "heading": "La PS2 leía DVD",
+        "items": [
+          "Un arma secreta"
+        ],
+        "icon": "📀"
+      }
+    },
+    {
+      "section": "El giro final",
+      "narration": "Y el giro final: ¿qué pasó con el acuerdo de Nintendo con Philips? Philips sacó por su cuenta varios juegos de personajes de Nintendo para su consola CD-i. Hoy son famosos en internet por lo malos que eran.",
+      "visual_query": "Philips CD-i",
+      "card": {
+        "layout": "title",
+        "heading": "El CD-i de Philips",
+        "items": [
+          "Famoso por lo malo"
+        ],
+        "icon": "🤦"
+      },
+      "photo": "Philips CD-i 910",
+      "photo_caption": "Philips CD-i"
+    },
+    {
+      "section": "El giro final",
+      "narration": "Nintendo no se hundió, ni mucho menos: volvió a lo grande con la Game Boy, la Wii o la Switch, como contamos en su documental. Pero perdió el trono de las consolas de sobremesa durante más de una década.",
+      "visual_query": "handheld console",
+      "card": {
+        "layout": "bullets",
+        "heading": "Nintendo sobrevivió",
+        "items": [
+          "Game Boy",
+          "Wii",
+          "Switch"
+        ],
+        "icon": "🍄"
+      }
+    },
+    {
+      "section": "La lección",
+      "narration": "Mi lección de esta historia: Nintendo tenía razón en querer controlar su negocio, pero lo hizo de la peor manera posible. Al humillar a un socio poderoso en público, convirtió a un aliado en su mayor rival.",
+      "visual_query": "light bulb",
+      "card": {
+        "layout": "quote",
+        "heading": "No humilles a tu socio",
+        "items": [
+          "Puede ser tu rival"
+        ],
+        "icon": "💡"
+      }
+    },
+    {
+      "section": "La lección",
+      "narration": "Y la de Sony: a veces el rechazo es el mejor impulso. Sin aquella traición, la PlayStation quizá habría sido solo un accesorio de la Super Nintendo.",
+      "visual_query": "rocket launch",
+      "card": {
+        "layout": "title",
+        "heading": "El rechazo como impulso",
+        "items": [
+          "Sin traición, no hay PlayStation"
+        ],
+        "icon": "🚀"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Si quieres la otra cara de esta historia, tienes en el canal el documental de Nintendo, de las cartas de 1889 al imperio del videojuego. Y cuéntame en los comentarios: ¿eres de PlayStation, de Nintendo o de Xbox?",
+      "visual_query": "game controllers",
+      "card": {
+        "layout": "title",
+        "heading": "¿De qué equipo eres?",
+        "items": [
+          "PlayStation, Nintendo o Xbox"
+        ],
+        "icon": "💬"
+      }
+    }
+  ]
+}

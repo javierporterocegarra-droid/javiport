@@ -1,0 +1,105 @@
+{
+  "topic": "Los relojes de los satélites GPS se adelantan unos 38 microsegundos al día por la relatividad y hay que corregirlos",
+  "title": "Sin Einstein, tu GPS fallaría kilómetros cada día #Shorts",
+  "description": "Por la relatividad, los relojes atómicos de los satélites GPS se adelantan unos 38 microsegundos al día respecto a los de la Tierra. Como la luz recorre unos 300 metros en una millonésima de segundo, sin corregirlo el GPS acumularía errores de kilómetros cada día.\n\n¿Qué pasaría si el GPS dejara de funcionar? Hoy a las 18:00 en TecnoHistoria.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "gps",
+    "einstein",
+    "relatividad",
+    "como funciona el gps",
+    "curiosidades ciencia",
+    "satelites",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#GPS",
+    "#Einstein",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Sabías que el GPS depende de la relatividad? 🤯👇",
+  "sources": [
+    "https://ds9a.nl/articles/posts/gps-gnss-how-do-they-work/",
+    "https://www.nist.gov/news-events/news/2019/10/economic-benefits-global-positioning-system-us-private-sector-study"
+  ],
+  "publish_at": "2026-12-24T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Giro",
+      "narration": "Tu GPS funciona gracias a Einstein. Sin su teoría, fallaría kilómetros cada día.",
+      "visual_query": "Albert Einstein",
+      "card": {
+        "layout": "title",
+        "heading": "Einstein en tu móvil",
+        "items": [
+          "De verdad"
+        ],
+        "icon": "🧠"
+      },
+      "photo": "Albert Einstein Head",
+      "photo_caption": "Albert Einstein"
+    },
+    {
+      "section": "El reloj",
+      "narration": "El GPS no mide distancias: mide tiempos. Los satélites llevan relojes atómicos, y tu móvil calcula dónde estás por lo que tarda cada señal.",
+      "visual_query": "atomic clock",
+      "card": {
+        "layout": "title",
+        "heading": "Todo es tiempo",
+        "items": [
+          "Relojes atómicos"
+        ],
+        "icon": "⏱️"
+      }
+    },
+    {
+      "section": "La relatividad",
+      "narration": "Pero por la relatividad, esos relojes se adelantan unos treinta y ocho microsegundos al día respecto a los de la Tierra.",
+      "visual_query": "satellite space",
+      "card": {
+        "layout": "number",
+        "heading": "38 µs",
+        "items": [
+          "Al día"
+        ],
+        "icon": "🌌"
+      }
+    },
+    {
+      "section": "El error",
+      "narration": "Parece nada, pero la luz recorre trescientos metros en una millonésima de segundo. Sin corregirlo, el GPS se desviaría kilómetros cada día.",
+      "visual_query": "map pin",
+      "card": {
+        "layout": "number",
+        "heading": "300 m",
+        "items": [
+          "Por cada millonésima de segundo"
+        ],
+        "icon": "📍"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "¿Y si el GPS dejara de funcionar? Hoy a las seis de la tarde, en el canal.",
+      "visual_query": "clock",
+      "card": {
+        "layout": "title",
+        "heading": "Hoy a las 18:00",
+        "items": [
+          "¿Y si se apagara?"
+        ],
+        "icon": "⏰"
+      }
+    }
+  ],
+  "playlists": [
+    "quepasaria"
+  ]
+}

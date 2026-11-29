@@ -1,0 +1,105 @@
+{
+  "topic": "Estafa del código de WhatsApp: nunca reenvíes el código de seis cifras; activa la verificación en dos pasos",
+  "title": "Si te piden este código de WhatsApp, es una estafa #Shorts",
+  "description": "Si alguien te pide que le reenvíes un código de seis cifras de WhatsApp, aunque parezca un amigo, es una estafa para robarte la cuenta. Protégete activando la verificación en dos pasos: Ajustes, Cuenta, Verificación en dos pasos.\n\nLa guía completa para proteger tu móvil de estafas, en TecnoHistoria.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "estafa whatsapp",
+    "codigo whatsapp",
+    "verificacion en dos pasos",
+    "ciberseguridad",
+    "estafas",
+    "incibe",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#Estafas",
+    "#WhatsApp",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Te ha llegado este mensaje alguna vez? Avisa a otros 👇",
+  "sources": [
+    "https://www.incibe.es/ciudadania/avisos/has-recibido-un-mensaje-desde-un-numero-desconocido-que-dice-ser-tu-hijo",
+    "https://www.incibe.es/incibe/sala-de-prensa/incibe-detecto-mas-de-122000-incidentes-de-ciberseguridad-en-2025"
+  ],
+  "publish_at": "2026-12-27T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "Si alguien te pide este código, te está robando WhatsApp.",
+      "visual_query": "phone warning",
+      "card": {
+        "layout": "title",
+        "heading": "¡Cuidado!",
+        "items": [
+          "Con este código"
+        ],
+        "icon": "🚨"
+      }
+    },
+    {
+      "section": "La estafa",
+      "narration": "Un amigo te escribe: te he enviado un código por error, ¿me lo pasas? Pero la cuenta de tu amigo ya ha sido robada.",
+      "visual_query": "chat message",
+      "card": {
+        "layout": "quote",
+        "heading": "«¿Me pasas el código?»",
+        "items": [
+          "La trampa"
+        ],
+        "icon": "🎣"
+      }
+    },
+    {
+      "section": "Qué pasa",
+      "narration": "Ese código de seis cifras sirve para registrar tu WhatsApp en otro móvil. Si lo das, pierdes tu cuenta y estafan a tus contactos.",
+      "visual_query": "smartphone",
+      "card": {
+        "layout": "number",
+        "heading": "6 cifras",
+        "items": [
+          "La llave de tu cuenta"
+        ],
+        "icon": "🔑"
+      }
+    },
+    {
+      "section": "Protégete",
+      "narration": "Actívalo ya: Ajustes, Cuenta, Verificación en dos pasos, y elige un PIN. Y nunca reenvíes ese código.",
+      "visual_query": "settings",
+      "card": {
+        "layout": "steps",
+        "heading": "Protégete",
+        "items": [
+          "Ajustes",
+          "Cuenta",
+          "Verificación en dos pasos"
+        ],
+        "icon": "🛡️"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Si te pasa, en España puedes llamar gratis al 017. La guía completa contra estafas, en el canal.",
+      "visual_query": "phone call",
+      "card": {
+        "layout": "number",
+        "heading": "017",
+        "items": [
+          "Ayuda gratis"
+        ],
+        "icon": "☎️"
+      }
+    }
+  ],
+  "playlists": [
+    "ia"
+  ]
+}
