@@ -16,7 +16,7 @@ Formato sugerido: **L** = vídeo largo, **S** = Short, **Q** = «¿qué pasaría
 5. [x] ¿Qué pasaría si la Tierra dejara de girar? — ~10k — Short `55-short-tierra-dejara-girar`
 6. [ ] ¿Qué pasaría si explotara la burbuja de la IA? (sin consejos de inversión)
 7. [x] ¿Qué pasaría si se cortaran los cables submarinos de internet? — `49-que-pasaria-cables-submarinos`
-8. [ ] ¿Qué pasaría si el GPS dejara de funcionar un día?
+8. [x] ¿Qué pasaría si el GPS dejara de funcionar un día? — `57-que-pasaria-gps`
 9. [ ] ¿Qué pasaría si la IA hiciera todos los trabajos de oficina?
 10. [ ] ¿Qué pasaría si vivieras un mes sin móvil?
 
@@ -46,7 +46,7 @@ Formato sugerido: **L** = vídeo largo, **S** = Short, **Q** = «¿qué pasaría
 31. [ ] Qué pasa dentro del cargador del móvil — tendencia 940k
 32. [ ] ¿Por qué no debes quitar el plástico de la tele? (y otros mitos) — tendencia 1,4 M
 33. [ ] Trucos de WhatsApp que casi nadie conoce — ~10k
-34. [ ] Cómo proteger tu móvil de estafas y hackers
+34. [x] Cómo proteger tu móvil de estafas y hackers — `58-proteger-movil-estafas`
 35. [ ] El modo oculto de tu móvil: opciones de desarrollador explicadas
 
 ### Historias de empresas y tecnología (L martes)
@@ -55,7 +55,7 @@ Formato sugerido: **L** = vídeo largo, **S** = Short, **Q** = «¿qué pasaría
 38. [ ] Elon Musk: la historia de SpaceX
 39. [x] Apple estuvo a 90 días de la quiebra: el regreso de Steve Jobs — `48-apple-90-dias-quiebra`
 40. [ ] Samsung: empezó vendiendo pescado seco
-41. [ ] Sony contra Nintendo: la traición que creó la PlayStation
+41. [x] Sony contra Nintendo: la traición que creó la PlayStation — `56-playstation-traicion-nintendo`
 42. [ ] Kodak inventó la cámara digital… y la escondió
 43. [ ] La historia de Google: del garaje a la IA
 44. [ ] BlackBerry: del móvil de los presidentes a desaparecer

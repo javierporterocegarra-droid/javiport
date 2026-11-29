@@ -1,0 +1,102 @@
+{
+  "topic": "Truco de IA para Navidad: pedir a ChatGPT o Gemini ideas de regalo personalizadas con presupuesto y gustos",
+  "title": "Truco: la IA te ayuda a elegir regalos de Navidad #Shorts",
+  "description": "¿No sabes qué regalar? Dile a ChatGPT o Gemini a quién es, qué le gusta, qué tiene ya y cuánto quieres gastar, y pídele diez ideas ordenadas por precio. Después pide que descarte las típicas. Comprueba siempre precios y tiendas tú mismo.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "regalos de navidad",
+    "truco ia",
+    "chatgpt",
+    "gemini",
+    "ideas de regalo",
+    "navidad",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#Navidad",
+    "#IA",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Cuál es el peor regalo que te han hecho? 😂👇",
+  "sources": [],
+  "publish_at": "2026-12-21T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "¿Te quedas en blanco con los regalos de Navidad? La IA te saca del apuro en un minuto.",
+      "visual_query": "christmas gifts",
+      "card": {
+        "layout": "title",
+        "heading": "Regalos con IA",
+        "items": [
+          "En un minuto"
+        ],
+        "icon": "🎁"
+      }
+    },
+    {
+      "section": "Paso 1",
+      "narration": "Dile a quién es, qué le gusta, qué tiene ya y tu presupuesto. Por ejemplo: mi padre, sesenta años, le encanta la cocina y el ciclismo, máximo cincuenta euros.",
+      "visual_query": "writing list",
+      "card": {
+        "layout": "steps",
+        "heading": "Dale contexto",
+        "items": [
+          "A quién",
+          "Qué le gusta",
+          "Presupuesto"
+        ],
+        "icon": "📝"
+      }
+    },
+    {
+      "section": "Paso 2",
+      "narration": "Pídele diez ideas ordenadas por precio. Y luego el truco: dile que descarte las típicas y te proponga algo original.",
+      "visual_query": "light bulb",
+      "card": {
+        "layout": "quote",
+        "heading": "«Descarta las típicas»",
+        "items": [
+          "El truco"
+        ],
+        "icon": "💡"
+      }
+    },
+    {
+      "section": "Ojo",
+      "narration": "Ojo: comprueba tú los precios y compra en tiendas de confianza. La IA puede equivocarse con precios o productos.",
+      "visual_query": "online shopping",
+      "card": {
+        "layout": "title",
+        "heading": "Comprueba precios",
+        "items": [
+          "Tiendas de confianza"
+        ],
+        "icon": "⚠️"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Y cuidado con las estafas de estas fechas: el sábado, la guía para proteger tu móvil, en el canal.",
+      "visual_query": "smartphone security",
+      "card": {
+        "layout": "title",
+        "heading": "Guía antiestafas",
+        "items": [
+          "Este sábado"
+        ],
+        "icon": "🛡️"
+      }
+    }
+  ],
+  "playlists": [
+    "ia"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "topic": "Truco de móvil: traducir una conversación en directo con el modo conversación de Google Traductor",
+  "title": "Truco: habla con cualquiera en otro idioma con tu móvil #Shorts",
+  "description": "Con el modo Conversación de Google Traductor puedes hablar con alguien en otro idioma: cada uno habla en el suyo y el móvil traduce en voz alta. Ideal para viajes o para la familia de fuera estas fiestas.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "google traductor",
+    "traducir conversacion",
+    "truco movil",
+    "idiomas",
+    "viajes",
+    "navidad",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#TrucosMóvil",
+    "#Traductor",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Con quién usarías este truco? 👇",
+  "sources": [
+    "https://translate.google.com/intl/es/about/"
+  ],
+  "publish_at": "2026-12-25T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "¿Familia de otro país en Navidad? Tu móvil hace de intérprete.",
+      "visual_query": "family dinner",
+      "card": {
+        "layout": "title",
+        "heading": "Tu móvil, intérprete",
+        "items": [
+          "En directo"
+        ],
+        "icon": "🗣️"
+      }
+    },
+    {
+      "section": "Cómo",
+      "narration": "Abre la app de Google Traductor, elige los dos idiomas, por ejemplo español e inglés, y toca el botón de Conversación, abajo en la pantalla.",
+      "visual_query": "phone app",
+      "card": {
+        "layout": "steps",
+        "heading": "Cómo",
+        "items": [
+          "Google Traductor",
+          "Elige los idiomas",
+          "Botón Conversación"
+        ],
+        "icon": "📱"
+      }
+    },
+    {
+      "section": "Uso",
+      "narration": "Cada uno habla en su idioma, por turnos, y el móvil traduce en voz alta y lo escribe en pantalla. Habla despacio y con frases cortas: así la traducción sale mucho mejor.",
+      "visual_query": "people talking",
+      "card": {
+        "layout": "bullets",
+        "heading": "Funciona así",
+        "items": [
+          "Hablas en español",
+          "Lo dice en el otro idioma",
+          "Y al revés"
+        ],
+        "icon": "🔁"
+      }
+    },
+    {
+      "section": "Extra",
+      "narration": "Truco extra: descarga los idiomas que vayas a usar. Así funciona sin conexión, perfecto para un viaje al extranjero sin datos.",
+      "visual_query": "airplane travel",
+      "card": {
+        "layout": "title",
+        "heading": "Sin conexión",
+        "items": [
+          "Descarga los idiomas"
+        ],
+        "icon": "✈️"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Feliz Navidad desde TecnoHistoria. Más trucos de móvil e IA, en el canal.",
+      "visual_query": "christmas tree",
+      "card": {
+        "layout": "title",
+        "heading": "Feliz Navidad",
+        "items": [
+          "De TecnoHistoria"
+        ],
+        "icon": "🎄"
+      }
+    }
+  ],
+  "playlists": [
+    "ia"
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "topic": "¿Qué pasaría si el GPS dejara de funcionar? Cómo funciona, todo lo que depende de él (tiempo, redes, bancos), coste y precedentes",
+  "title": "¿Qué pasaría si el GPS dejara de funcionar un día?",
+  "description": "¿Qué pasaría si el GPS dejara de funcionar un día? No solo perderías el mapa del móvil: el GPS es también el reloj más preciso del planeta, y lo usan las redes de telefonía, muchas redes eléctricas y los bancos para sincronizarse.\n\nEn este vídeo vemos cómo funciona de verdad (y por qué hay que corregir la relatividad de Einstein para que no se equivoque kilómetros cada día), qué fallaría hora a hora, por qué tu móvil seguramente seguiría funcionando gracias a Galileo, GLONASS y BeiDou, y cuánto costaría: según un estudio de RTI International para el NIST, alrededor de 1.000 millones de dólares al día solo en Estados Unidos.\n\nTambién casos reales, como la caída de Galileo durante seis días en 2019, y qué puedes hacer para no depender del todo del GPS.\n\nSuscríbete a TecnoHistoria para más «¿qué pasaría si…?» con datos.",
+  "tags": [
+    "que pasaria si",
+    "gps",
+    "que pasaria si el gps dejara de funcionar",
+    "como funciona el gps",
+    "galileo",
+    "satelites",
+    "relatividad gps",
+    "tecnologia",
+    "curiosidades tecnologia",
+    "tecnohistoria"
+  ],
+  "hashtags": [
+    "#QuéPasaríaSi",
+    "#GPS",
+    "#TecnoHistoria"
+  ],
+  "thumbnail_text": "¿Sin GPS?",
+  "thumbnail_badge": "1.000 M$/día",
+  "thumbnail_icon": "🛰️",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Sabrías llegar a casa sin el GPS del móvil? Sé sincero 👇",
+  "playlists": [
+    "quepasaria"
+  ],
+  "sources": [
+    "https://www.nist.gov/news-events/news/2019/10/economic-benefits-global-positioning-system-us-private-sector-study",
+    "https://www.rti.org/impact/gps-14-trillion-economic-engine",
+    "https://www.nist.gov/system/files/documents/2020/02/06/gps_finalreport618.pdf",
+    "https://www.itpro.com/it-infrastructure/34019/europe-s-galileo-satellite-system-crippled-by-days-long-outage",
+    "https://insidegnss.com/brussels-view-lessons-to-be-learned-from-galileo-signal-outage/",
+    "https://ds9a.nl/articles/posts/gps-gnss-how-do-they-work/",
+    "https://www.space.com/the-universe/sun/wonky-row-crops-and-possessed-tractors-the-surprising-impact-of-solar-storms-on-modern-farming"
+  ],
+  "publish_at": "2026-12-24T18:00:00",
+  "tz": "Europe/Madrid",
+  "format": "long",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "Hoy, sin darte cuenta, has usado el GPS decenas de veces. No solo para ir a algún sitio. También cuando has pagado con tarjeta, cuando has hecho una llamada o cuando ha llegado la luz a tu casa. ¿Qué pasaría si mañana el GPS dejara de funcionar en todo el mundo?",
+      "visual_query": "satellite orbit earth",
+      "card": {
+        "layout": "title",
+        "heading": "¿Y si el GPS se apagara?",
+        "items": [
+          "Lo usas más de lo que crees"
+        ],
+        "icon": "🛰️"
+      },
+      "ai_video": "a young man standing on a busy city street at dusk looking confused at his smartphone map, cars passing, cinematic"
+    },
+    {
+      "section": "La promesa",
+      "narration": "En este vídeo vamos a ver cómo funciona de verdad el GPS, todo lo que depende de él sin que lo sepamos, qué pasaría hora a hora si fallara y por qué, por suerte, no sería el fin del mundo.",
+      "visual_query": "world map",
+      "card": {
+        "layout": "steps",
+        "heading": "Lo que vas a ver",
+        "items": [
+          "Cómo funciona",
+          "Qué depende de él",
+          "Qué pasaría"
+        ],
+        "icon": "🧭"
+      },
+      "ai_video": "a delivery van driver in a parked van at night checking a phone navigation screen, rain on the windshield, cinematic"
+    },
+    {
+      "section": "Un poco de historia",
+      "narration": "Empecemos por su origen. El GPS lo creó el ejército de Estados Unidos en los años setenta. En 1983, después de que la Unión Soviética derribara un avión de pasajeros coreano que se había desviado de su ruta, el presidente Ronald Reagan anunció que el sistema se abriría al uso civil.",
+      "visual_query": "military satellite",
+      "card": {
+        "layout": "number",
+        "heading": "1983",
+        "items": [
+          "El GPS se abre a los civiles"
+        ],
+        "icon": "📜"
+      }
+    },
+    {
+      "section": "Un poco de historia",
+      "narration": "Durante años, la señal civil se degradaba a propósito para que fuera menos precisa. En mayo del año 2000, Estados Unidos dejó de hacerlo, y de repente cualquier receptor pasó a tener una precisión de pocos metros. Ahí empezó la era de los navegadores en el coche y, años después, de los mapas en el móvil.",
+      "visual_query": "car navigation",
+      "card": {
+        "layout": "title",
+        "heading": "Año 2000",
+        "items": [
+          "Precisión para todos"
+        ],
+        "icon": "🚗"
+      }
+    },
+    {
+      "section": "Cómo funciona",
+      "narration": "El GPS es un sistema de Estados Unidos formado por unos treinta satélites que dan vueltas a la Tierra a unos veinte mil kilómetros de altura. Cada uno lleva relojes atómicos a bordo, de una precisión increíble.",
+      "visual_query": "GPS satellite",
+      "card": {
+        "layout": "number",
+        "heading": "~20.000 km",
+        "items": [
+          "Altura de los satélites GPS"
+        ],
+        "icon": "🛰️"
+      },
+      "photo": "GPS Block IIIA",
+      "photo_caption": "Un satélite GPS"
+    },
+    {
+      "section": "Cómo funciona",
+      "narration": "Los satélites no te localizan a ti. Solo emiten continuamente la hora exacta y su posición. Tu móvil recibe las señales de varios a la vez y, por el tiempo que tarda cada una en llegar, calcula dónde estás.",
+      "visual_query": "smartphone map",
+      "card": {
+        "layout": "steps",
+        "heading": "Cómo te sitúa",
+        "items": [
+          "Los satélites emiten la hora",
+          "Tu móvil recibe varias señales",
+          "Calcula tu posición"
+        ],
+        "icon": "📍"
+      }
+    },
+    {
+      "section": "Dato sorpresa",
+      "narration": "Y aquí está el dato que sorprende: la clave del GPS no es la posición, es el tiempo. La luz recorre unos trescientos metros en una millonésima de segundo. Un error de una millonésima en los relojes y tu posición se desviaría trescientos metros.",
+      "visual_query": "atomic clock",
+      "card": {
+        "layout": "number",
+        "heading": "300 m",
+        "items": [
+          "Error por una millonésima"
+        ],
+        "icon": "⏱️"
+      }
+    },
+    {
+      "section": "Dato sorpresa",
+      "narration": "Es tan preciso que hay que corregir la relatividad de Einstein. Por ir tan rápido y tan lejos de la gravedad terrestre, los relojes de los satélites se adelantan unos treinta y ocho microsegundos al día. Si no se corrigiera, el GPS acumularía errores de kilómetros cada día.",
+      "visual_query": "Albert Einstein",
+      "card": {
+        "layout": "quote",
+        "heading": "Einstein en tu móvil",
+        "items": [
+          "38 microsegundos al día"
+        ],
+        "icon": "🧠"
+      },
+      "photo": "Albert Einstein Head",
+      "photo_caption": "Albert Einstein"
+    },
+    {
+      "section": "Suscríbete",
+      "narration": "Si te gustan estos experimentos de qué pasaría si, suscríbete a TecnoHistoria. Hay uno nuevo cada semana.",
+      "visual_query": "subscribe",
+      "card": {
+        "layout": "title",
+        "heading": "Suscríbete",
+        "items": [
+          "Uno nuevo cada semana"
+        ],
+        "icon": "🔔"
+      }
+    },
+    {
+      "section": "Lo que depende",
+      "narration": "Por eso el GPS no es solo un mapa: es el reloj más preciso del planeta, y gratis. Las redes de telefonía móvil lo usan para sincronizar sus antenas. Muchas redes eléctricas y bancos lo usan para marcar la hora exacta de cada operación.",
+      "visual_query": "cell tower",
+      "card": {
+        "layout": "bullets",
+        "heading": "El reloj del mundo",
+        "items": [
+          "Redes móviles",
+          "Redes eléctricas",
+          "Bancos y bolsas"
+        ],
+        "icon": "🌐"
+      }
+    },
+    {
+      "section": "Lo que depende",
+      "narration": "Y luego está todo lo que se mueve: aviones, barcos, camiones de reparto, ambulancias, taxis, la agricultura de precisión, los drones o las apps de comida a domicilio.",
+      "visual_query": "delivery truck",
+      "card": {
+        "layout": "bullets",
+        "heading": "Lo que se mueve",
+        "items": [
+          "Aviones y barcos",
+          "Reparto y taxis",
+          "Tractores y drones"
+        ],
+        "icon": "🚚"
+      }
+    },
+    {
+      "section": "Hora 1",
+      "narration": "Ahora, el experimento. Hora uno: los satélites GPS dejan de emitir. Lo primero que notas: el mapa del móvil se queda pensando. Los conductores que no conocen el camino tienen que parar. Las apps de taxi y reparto ya no saben dónde está nadie.",
+      "visual_query": "phone gps lost",
+      "card": {
+        "layout": "title",
+        "heading": "Hora 1",
+        "items": [
+          "El mapa se queda pensando"
+        ],
+        "icon": "🗺️"
+      }
+    },
+    {
+      "section": "Hora 1",
+      "narration": "Pero aquí viene la primera buena noticia: tu móvil probablemente seguiría sabiendo dónde estás. Los móviles modernos no usan solo GPS: también Galileo, el sistema europeo, GLONASS, el ruso, y BeiDou, el chino. Si solo cayera el GPS, los demás cubrirían el hueco.",
+      "visual_query": "satellite constellation",
+      "card": {
+        "layout": "bullets",
+        "heading": "Los otros sistemas",
+        "items": [
+          "Galileo (Europa)",
+          "GLONASS (Rusia)",
+          "BeiDou (China)"
+        ],
+        "icon": "🛟"
+      }
+    },
+    {
+      "section": "Hora 1",
+      "narration": "Y aunque fallaran todos los satélites, tu móvil aún tendría un truco: estimar su posición por las redes wifi y las antenas de telefonía cercanas. En una ciudad, eso da una ubicación aproximada, de decenas o cientos de metros. Suficiente para saber en qué barrio estás, no para seguir una ruta calle a calle.",
+      "visual_query": "wifi city",
+      "card": {
+        "layout": "bullets",
+        "heading": "El plan B del móvil",
+        "items": [
+          "Redes wifi cercanas",
+          "Antenas de telefonía",
+          "Precisión aproximada"
+        ],
+        "icon": "📶"
+      }
+    },
+    {
+      "section": "Día 1",
+      "narration": "Supongamos lo peor: que fallaran todos los sistemas a la vez. Día uno. Los aviones tienen sistemas de navegación de respaldo y los pilotos están entrenados para volar sin GPS, pero los aeropuertos reducirían el tráfico. Los barcos volverían a métodos más antiguos.",
+      "visual_query": "airplane cockpit",
+      "card": {
+        "layout": "title",
+        "heading": "Día 1",
+        "items": [
+          "Aviones con respaldo"
+        ],
+        "icon": "✈️"
+      }
+    },
+    {
+      "section": "Día 1",
+      "narration": "Las redes de telefonía y eléctricas tienen relojes de respaldo que aguantan un tiempo sin GPS. Pero, según un estudio para el Gobierno de Estados Unidos, las redes móviles irían empeorando poco a poco a medida que esos relojes se desajustaran.",
+      "visual_query": "server room",
+      "card": {
+        "layout": "title",
+        "heading": "Relojes de respaldo",
+        "items": [
+          "Aguantan, pero no siempre"
+        ],
+        "icon": "🕰️"
+      }
+    },
+    {
+      "section": "El coste",
+      "narration": "¿Cuánto costaría? Ese estudio, de RTI International para el Instituto Nacional de Estándares de Estados Unidos, calculó en 2019 que una caída total del GPS costaría a la economía estadounidense alrededor de mil millones de dólares al día.",
+      "visual_query": "money",
+      "card": {
+        "layout": "number",
+        "heading": "1.000 M$",
+        "items": [
+          "Al día, solo en EE. UU."
+        ],
+        "icon": "💸"
+      }
+    },
+    {
+      "section": "El coste",
+      "narration": "Y si durara un mes, unos treinta mil millones. Más todavía si coincidiera con la época de siembra, porque los tractores modernos se guían por satélite para plantar con una precisión de centímetros.",
+      "visual_query": "tractor field",
+      "card": {
+        "layout": "chart",
+        "heading": "Coste de una caída del GPS en EE. UU.",
+        "items": [
+          "1 día: 1.000 M$",
+          "30 días: 30.300 M$"
+        ],
+        "icon": "📉"
+      }
+    },
+    {
+      "section": "Ya ha pasado",
+      "narration": "¿Ha pasado algo parecido? Sí, a menor escala. En julio de 2019, el sistema europeo Galileo dejó de funcionar durante unos seis días por un fallo en sus instalaciones de tierra. La mayoría de la gente ni se enteró, porque los móviles cambiaron solos al GPS.",
+      "visual_query": "control room",
+      "card": {
+        "layout": "number",
+        "heading": "6 días",
+        "items": [
+          "Galileo caído (2019)"
+        ],
+        "icon": "🇪🇺"
+      }
+    },
+    {
+      "section": "Ya ha pasado",
+      "narration": "Y en mayo de 2024, una tormenta solar muy fuerte desorientó a tractores guiados por satélite en Estados Unidos. Además, en los últimos años, las interferencias en zonas cercanas a conflictos han obligado a muchos aviones a volar sin poder fiarse de su GPS.",
+      "visual_query": "solar storm aurora",
+      "card": {
+        "layout": "bullets",
+        "heading": "Avisos recientes",
+        "items": [
+          "Tormenta solar (2024)",
+          "Interferencias en conflictos"
+        ],
+        "icon": "⚠️"
+      }
+    },
+    {
+      "section": "¿Es posible?",
+      "narration": "Entonces, ¿podría apagarse todo a la vez? Muy improbable. Son cuatro sistemas distintos, de países distintos, con decenas de satélites cada uno. El riesgo real son las interferencias locales, las tormentas solares extremas y los ataques a una zona concreta.",
+      "visual_query": "earth night satellites",
+      "card": {
+        "layout": "title",
+        "heading": "Muy improbable",
+        "items": [
+          "Cuatro sistemas distintos"
+        ],
+        "icon": "✅"
+      }
+    },
+    {
+      "section": "Qué puedes hacer",
+      "narration": "¿Y tú qué puedes hacer? Descarga los mapas de tu zona para usarlos sin conexión, aprende a orientarte por las calles principales de tu ciudad y, en viajes largos por zonas aisladas, lleva un mapa en papel. Parece de otro siglo, pero nunca se queda sin batería ni sin señal.",
+      "visual_query": "paper map car",
+      "card": {
+        "layout": "steps",
+        "heading": "Tu plan B",
+        "items": [
+          "Mapas sin conexión",
+          "Orientarte sin móvil",
+          "Mapa en papel"
+        ],
+        "icon": "🧰"
+      }
+    },
+    {
+      "section": "La lección",
+      "narration": "Mi conclusión: el GPS es una de esas tecnologías invisibles que sostienen el mundo moderno. No es solo un mapa, es el reloj que sincroniza la economía. Que fallara del todo es casi imposible, pero entender cuánto dependemos de él nos ayuda a no fiarlo todo a una sola pieza.",
+      "visual_query": "light bulb",
+      "card": {
+        "layout": "quote",
+        "heading": "El reloj invisible",
+        "items": [
+          "Que sincroniza el mundo"
+        ],
+        "icon": "💡"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Si quieres otro qué pasaría si, tienes en el canal qué pasaría si se cortaran los cables submarinos de internet. Y cuéntame en los comentarios: ¿sabrías llegar a casa sin el GPS del móvil?",
+      "visual_query": "city street",
+      "card": {
+        "layout": "title",
+        "heading": "¿Sabrías volver a casa?",
+        "items": [
+          "Sin el GPS del móvil"
+        ],
+        "icon": "💬"
+      }
+    }
+  ]
+}

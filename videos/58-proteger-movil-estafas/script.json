@@ -1,0 +1,377 @@
+{
+  "topic": "Cómo proteger tu móvil de estafas y hackers en 2026: las 8 estafas más comunes y 5 ajustes de seguridad",
+  "title": "Cómo proteger tu móvil de estafas y hackers (guía 2026)",
+  "description": "Cómo proteger tu móvil de estafas y hackers en 2026. Según INCIBE, en 2025 se gestionaron más de 122.000 incidentes de ciberseguridad en España, y más de 45.000 fueron fraudes online.\n\nEn esta guía aprenderás a detectar las estafas más comunes: el falso hijo («Hola mamá, número nuevo»), el falso paquete (smishing), el falso banco que pide un código, la voz clonada con IA, el robo de cuentas de WhatsApp con un código de seis cifras, las llamadas perdidas de números extranjeros, los códigos QR falsos y el falso soporte técnico.\n\nY a blindar tu móvil en 10 minutos con 5 ajustes: verificación en dos pasos de WhatsApp, llaves de acceso (passkeys), contraseñas únicas con verificación en dos pasos, actualizaciones y localizar y borrar el móvil si te lo roban.\n\nSi ya has caído en una estafa, qué hacer paso a paso. Y recuerda: en España, el 017 es la línea gratuita y confidencial de ayuda en ciberseguridad de INCIBE.\n\nCompártelo con tu familia. Suscríbete a TecnoHistoria: una guía práctica cada sábado.",
+  "tags": [
+    "estafas",
+    "proteger movil",
+    "seguridad movil",
+    "estafa hola mama",
+    "smishing",
+    "estafa whatsapp",
+    "incibe",
+    "017",
+    "verificacion en dos pasos",
+    "passkeys",
+    "ciberseguridad",
+    "hackers",
+    "tecnohistoria"
+  ],
+  "hashtags": [
+    "#Ciberseguridad",
+    "#Estafas",
+    "#TecnoHistoria"
+  ],
+  "thumbnail_text": "Que no te estafen",
+  "thumbnail_badge": "2026",
+  "thumbnail_icon": "🛡️",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Te ha llegado alguna de estas estafas? Cuéntalo para avisar a otros 👇",
+  "playlists": [
+    "ia"
+  ],
+  "sources": [
+    "https://www.incibe.es/incibe/sala-de-prensa/incibe-detecto-mas-de-122000-incidentes-de-ciberseguridad-en-2025",
+    "https://espanadigital.gob.es/actualidad/incibe-gestiono-122223-incidentes-de-ciberseguridad-en-2025-un-26-mas-que-el-ano",
+    "https://www.incibe.es/ciudadania/avisos/has-recibido-un-mensaje-desde-un-numero-desconocido-que-dice-ser-tu-hijo",
+    "https://www.incibe.es/ciudadania/avisos/campana-de-smishing-que-suplanta-empresas-de-paqueteria-con-la-excusa-de-que",
+    "https://andaluciainforma.eldiario.es/?p=28014",
+    "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/Paginas/2026/140726-telefono-017-ayuda-ciberseguridad.aspx",
+    "https://www.pandasecurity.com/es/mediacenter/wangiri-estafas-actuales-ciberdelincuentes/"
+  ],
+  "publish_at": "2026-12-26T18:00:00",
+  "tz": "Europe/Madrid",
+  "format": "long",
+  "scenes": [
+    {
+      "section": "El resultado",
+      "narration": "«Hola mamá, se me ha roto el móvil, este es mi número nuevo.» Si alguna vez te ha llegado un mensaje así, estás ante una de las estafas más comunes en España. En esta guía vas a aprender a detectarla, junto a otras siete, y a blindar tu móvil en diez minutos.",
+      "visual_query": "phone message",
+      "card": {
+        "layout": "quote",
+        "heading": "«Hola mamá, número nuevo»",
+        "items": [
+          "La estafa más común"
+        ],
+        "icon": "📱"
+      },
+      "ai_video": "a worried middle-aged woman sitting on a sofa reading a message on her smartphone, evening living room light, cinematic"
+    },
+    {
+      "section": "El problema",
+      "narration": "Los datos son claros. Según el Instituto Nacional de Ciberseguridad, INCIBE, en 2025 se gestionaron más de ciento veintidós mil incidentes de ciberseguridad en España, un veintiséis por ciento más que el año anterior. Más de cuarenta y cinco mil fueron fraudes online.",
+      "visual_query": "cybersecurity screen",
+      "card": {
+        "layout": "chart",
+        "heading": "Incidentes gestionados por INCIBE",
+        "items": [
+          "2025: 122.223",
+          "Fraudes online: 45.445"
+        ],
+        "icon": "📈"
+      }
+    },
+    {
+      "section": "Requisitos",
+      "narration": "Qué necesitas: tu móvil, diez minutos y, si quieres, ayuda gratis. Porque en España existe el 017, la línea de ayuda en ciberseguridad de INCIBE: gratuita, confidencial y disponible todos los días de ocho de la mañana a once de la noche.",
+      "visual_query": "phone call help",
+      "card": {
+        "layout": "number",
+        "heading": "017",
+        "items": [
+          "Ayuda gratis en ciberseguridad"
+        ],
+        "icon": "☎️"
+      }
+    },
+    {
+      "section": "Suscríbete",
+      "narration": "Si te gustan estas guías prácticas, suscríbete a TecnoHistoria. Cada sábado hay una nueva. Y compártela con quien más la necesite.",
+      "visual_query": "subscribe",
+      "card": {
+        "layout": "title",
+        "heading": "Suscríbete",
+        "items": [
+          "Y compártela con tu familia"
+        ],
+        "icon": "🔔"
+      }
+    },
+    {
+      "section": "Parte 1: detectar",
+      "narration": "Primera parte: detectar las estafas. Casi todas comparten tres ingredientes: urgencia, una emoción fuerte y una petición de dinero o de datos. Si un mensaje tiene los tres, para.",
+      "visual_query": "warning sign",
+      "card": {
+        "layout": "steps",
+        "heading": "La fórmula de la estafa",
+        "items": [
+          "Urgencia",
+          "Emoción",
+          "Dinero o datos"
+        ],
+        "icon": "🚨"
+      }
+    },
+    {
+      "section": "Estafa 1",
+      "narration": "Estafa uno: el falso hijo o hija. Llega un mensaje de un número desconocido diciendo que se le ha roto el móvil y que necesita dinero urgente para algo. Qué hacer: llama al número de siempre de tu familiar. Casi siempre te contestará tranquilamente.",
+      "visual_query": "worried parent phone",
+      "card": {
+        "layout": "title",
+        "heading": "El falso hijo",
+        "items": [
+          "Llama a su número de siempre"
+        ],
+        "icon": "1️⃣"
+      }
+    },
+    {
+      "section": "Estafa 2",
+      "narration": "Estafa dos: el paquete pendiente. Un SMS dice que tu paquete está retenido y que pagues una pequeña cantidad en un enlace. Es lo que se llama smishing. Las empresas de mensajería no suelen cobrar así. No pulses: entra tú mismo en la web oficial.",
+      "visual_query": "delivery box",
+      "card": {
+        "layout": "title",
+        "heading": "El falso paquete",
+        "items": [
+          "No pulses el enlace"
+        ],
+        "icon": "2️⃣"
+      }
+    },
+    {
+      "section": "Estafa 3",
+      "narration": "Estafa tres: el falso banco. Te llaman o te escriben diciendo que han detectado un movimiento raro y te piden un código que te acaba de llegar por SMS. Tu banco nunca te pedirá ese código. Ese código es la llave de tu cuenta.",
+      "visual_query": "bank card",
+      "card": {
+        "layout": "quote",
+        "heading": "Nunca des el código",
+        "items": [
+          "Tu banco no lo pide"
+        ],
+        "icon": "3️⃣"
+      }
+    },
+    {
+      "section": "Estafa 4",
+      "narration": "Estafa cuatro: la voz clonada. Con inteligencia artificial ya se puede imitar una voz con pocos segundos de audio. INCIBE ha alertado de estafas que combinan llamadas con voces falsas y mensajes urgentes. Acordad en familia una palabra clave para emergencias.",
+      "visual_query": "phone call voice",
+      "card": {
+        "layout": "title",
+        "heading": "La voz clonada",
+        "items": [
+          "Usad una palabra clave"
+        ],
+        "icon": "4️⃣"
+      }
+    },
+    {
+      "section": "Estafa 5",
+      "narration": "Estafa cinco: el código de WhatsApp. Alguien te escribe, a veces desde la cuenta de un amigo ya robada, pidiendo que le reenvíes un código de seis cifras que te ha llegado por error. Si lo haces, se queda con tu cuenta.",
+      "visual_query": "chat app",
+      "card": {
+        "layout": "title",
+        "heading": "El código de WhatsApp",
+        "items": [
+          "Nunca lo reenvíes"
+        ],
+        "icon": "5️⃣"
+      }
+    },
+    {
+      "section": "Estafa 6",
+      "narration": "Estafa seis: la llamada perdida de un número extranjero. Es el llamado wangiri: te hacen una llamada de un segundo desde un prefijo internacional raro para que devuelvas la llamada, y esa llamada sale carísima. Si no conoces el número, no devuelvas la llamada.",
+      "visual_query": "missed call phone",
+      "card": {
+        "layout": "title",
+        "heading": "La llamada perdida",
+        "items": [
+          "No la devuelvas"
+        ],
+        "icon": "6️⃣"
+      }
+    },
+    {
+      "section": "Estafa 7",
+      "narration": "Estafa siete: el código QR falso. Algunos delincuentes pegan pegatinas con códigos QR falsos encima de los auténticos, por ejemplo en parquímetros o en carteles, para llevarte a una web que imita la de pago. Antes de pagar, comprueba que la dirección web es la oficial.",
+      "visual_query": "qr code sticker",
+      "card": {
+        "layout": "title",
+        "heading": "El QR falso",
+        "items": [
+          "Mira la dirección web"
+        ],
+        "icon": "7️⃣"
+      }
+    },
+    {
+      "section": "Estafa 8",
+      "narration": "Estafa ocho: el falso soporte técnico. Te llaman diciendo que son de una gran empresa tecnológica y que tu ordenador o tu móvil tiene un virus, y te piden instalar un programa para arreglarlo. Ese programa les da el control. Ninguna gran empresa te llama así por sorpresa: cuelga.",
+      "visual_query": "tech support call",
+      "card": {
+        "layout": "title",
+        "heading": "El falso técnico",
+        "items": [
+          "Cuelga"
+        ],
+        "icon": "8️⃣"
+      }
+    },
+    {
+      "section": "Parte 2: blindar",
+      "narration": "Segunda parte: blindar tu móvil. Cinco ajustes que llevan diez minutos y te protegen de casi todo lo anterior.",
+      "visual_query": "smartphone security",
+      "card": {
+        "layout": "title",
+        "heading": "Blinda tu móvil",
+        "items": [
+          "5 ajustes, 10 minutos"
+        ],
+        "icon": "🛡️"
+      }
+    },
+    {
+      "section": "Ajuste 1",
+      "narration": "Ajuste uno: activa la verificación en dos pasos de WhatsApp. En Ajustes, Cuenta, Verificación en dos pasos, crea un PIN de seis cifras. Así, aunque alguien consiga tu código por SMS, no podrá registrar tu cuenta sin ese PIN.",
+      "visual_query": "whatsapp settings",
+      "card": {
+        "layout": "steps",
+        "heading": "WhatsApp en 2 pasos",
+        "items": [
+          "Ajustes",
+          "Cuenta",
+          "Verificación en dos pasos"
+        ],
+        "icon": "🔐"
+      }
+    },
+    {
+      "section": "Ajuste 2",
+      "narration": "Ajuste dos: usa llaves de acceso, o passkeys, en tus cuentas de Google, Apple y otras que lo permitan. Funcionan con tu huella o tu cara en lugar de una contraseña, y no se pueden robar con una web falsa.",
+      "visual_query": "fingerprint phone",
+      "card": {
+        "layout": "title",
+        "heading": "Llaves de acceso",
+        "items": [
+          "Tu huella en vez de contraseña"
+        ],
+        "icon": "🗝️"
+      }
+    },
+    {
+      "section": "Ajuste 3",
+      "narration": "Ajuste tres: en las cuentas importantes que aún usan contraseña, activa la verificación en dos pasos con una aplicación de autenticación, mejor que por SMS. Y no repitas contraseñas: si te roban una, te roban todas.",
+      "visual_query": "password lock",
+      "card": {
+        "layout": "bullets",
+        "heading": "Contraseñas",
+        "items": [
+          "Verificación en dos pasos",
+          "Mejor app que SMS",
+          "Nunca repetidas"
+        ],
+        "icon": "🔑"
+      }
+    },
+    {
+      "section": "Ajuste 4",
+      "narration": "Ajuste cuatro: actualiza el móvil y las apps. Las actualizaciones tapan agujeros de seguridad que los delincuentes ya conocen. Activa las actualizaciones automáticas y no instales apps fuera de las tiendas oficiales.",
+      "visual_query": "software update",
+      "card": {
+        "layout": "title",
+        "heading": "Actualiza siempre",
+        "items": [
+          "Y solo tiendas oficiales"
+        ],
+        "icon": "🔄"
+      }
+    },
+    {
+      "section": "Ajuste 5",
+      "narration": "Ajuste cinco: activa el bloqueo de pantalla y la función de localizar tu móvil, para poder bloquearlo o borrarlo si te lo roban. En Android se llama Encontrar mi dispositivo y en iPhone, Buscar.",
+      "visual_query": "lost phone",
+      "card": {
+        "layout": "bullets",
+        "heading": "Si te lo roban",
+        "items": [
+          "Bloqueo de pantalla",
+          "Localizar y borrar"
+        ],
+        "icon": "📍"
+      }
+    },
+    {
+      "section": "Ajuste extra",
+      "narration": "Y un ajuste extra: mira qué permisos tienen tus apps. Una linterna o un juego no necesitan acceso a tus contactos, tus mensajes o tu ubicación. En los ajustes del móvil puedes revisar y quitar permisos app por app.",
+      "visual_query": "app permissions",
+      "card": {
+        "layout": "title",
+        "heading": "Revisa los permisos",
+        "items": [
+          "App por app"
+        ],
+        "icon": "🧐"
+      }
+    },
+    {
+      "section": "Si ya te ha pasado",
+      "narration": "¿Y si ya has caído? Primero, llama a tu banco para bloquear tarjetas y operaciones. Después, cambia las contraseñas desde otro dispositivo y denuncia en la Policía o la Guardia Civil. Y si no sabes por dónde empezar, llama al 017.",
+      "visual_query": "police station",
+      "card": {
+        "layout": "steps",
+        "heading": "Si has caído",
+        "items": [
+          "Llama a tu banco",
+          "Cambia contraseñas",
+          "Denuncia",
+          "Llama al 017"
+        ],
+        "icon": "🆘"
+      }
+    },
+    {
+      "section": "Errores comunes",
+      "narration": "Los errores más comunes: pensar que a ti no te va a pasar, fiarte porque el mensaje usa tu nombre o el logo del banco, y tener vergüenza de pedir ayuda. A cualquiera le puede pasar, y pedir ayuda rápido es lo que más reduce el daño.",
+      "visual_query": "embarrassed person",
+      "card": {
+        "layout": "bullets",
+        "heading": "Errores típicos",
+        "items": [
+          "«A mí no me pasa»",
+          "Fiarse del logo",
+          "Vergüenza de pedir ayuda"
+        ],
+        "icon": "❌"
+      }
+    },
+    {
+      "section": "Resumen",
+      "narration": "Resumen: desconfía de la urgencia, nunca des códigos, llama tú al número de siempre, activa la verificación en dos pasos y las llaves de acceso, actualiza el móvil y recuerda el 017.",
+      "visual_query": "checklist",
+      "card": {
+        "layout": "steps",
+        "heading": "Recuerda",
+        "items": [
+          "Desconfía de la urgencia",
+          "Nunca des códigos",
+          "2 pasos y passkeys",
+          "017"
+        ],
+        "icon": "✅"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Comparte este vídeo con tus padres, tus abuelos o quien más lo necesite: puede ahorrarles un disgusto estas Navidades. Y si quieres aprender a detectar fotos y vídeos falsos hechos con IA, tienes la guía en el canal. Cuéntame: ¿te ha llegado alguna de estas estafas?",
+      "visual_query": "family christmas",
+      "card": {
+        "layout": "title",
+        "heading": "Compártelo",
+        "items": [
+          "Puede ahorrar un disgusto"
+        ],
+        "icon": "🎁"
+      }
+    }
+  ]
+}
