@@ -1,0 +1,285 @@
+{
+  "topic": "Cómo usar la IA para buscar trabajo en 2027: currículum a medida, logros, carta, investigar la empresa y simulacro de entrevista",
+  "title": "Cómo usar la IA para buscar trabajo: CV, carta y entrevista (2027)",
+  "description": "Cómo usar la inteligencia artificial para buscar trabajo en 2027, paso a paso y gratis con ChatGPT, Gemini o Claude. Tu currículum tiene unos segundos para convencer y muchas empresas lo filtran primero con programas que buscan palabras clave.\n\nEn esta guía aprenderás a:\n1. Adaptar tu CV a cada oferta sin inventar nada.\n2. Convertir tareas en logros con cifras reales.\n3. Escribir una carta de presentación que no suene a plantilla.\n4. Investigar la empresa (comprobando las fuentes).\n5. Hacer un simulacro de entrevista en voz alta con el método STAR.\n6. Mejorar tu perfil profesional online.\n\nTambién los errores más comunes y qué datos personales no deberías compartir.\n\nSuscríbete a TecnoHistoria: una guía práctica de inteligencia artificial cada sábado.",
+  "tags": [
+    "ia para buscar trabajo",
+    "chatgpt para buscar trabajo",
+    "curriculum con ia",
+    "cv con chatgpt",
+    "carta de presentacion",
+    "entrevista de trabajo",
+    "metodo star",
+    "buscar empleo",
+    "inteligencia artificial",
+    "linkedin",
+    "tecnohistoria"
+  ],
+  "hashtags": [
+    "#Empleo",
+    "#IA",
+    "#TecnoHistoria"
+  ],
+  "thumbnail_text": "Trabajo con IA",
+  "thumbnail_badge": "2027",
+  "thumbnail_icon": "💼",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Cuál es la pregunta de entrevista que más te ha costado responder? 👇",
+  "playlists": [
+    "ia"
+  ],
+  "sources": [
+    "https://www.jobscan.co/blog/how-recruiters-really-read-your-resume/",
+    "https://career.uconn.edu/blog/2026/03/09/the-6-second-scan-how-to-pass-the-2026-resume-filter/",
+    "https://resources.workable.com/career-center/how-to-optimize-your-resume-for-an-ats/",
+    "https://www.mykelly.com/career-advice/ai-workplace/ats-friendly-resume"
+  ],
+  "publish_at": "2027-01-02T18:00:00",
+  "tz": "Europe/Madrid",
+  "format": "long",
+  "scenes": [
+    {
+      "section": "El resultado",
+      "narration": "Año nuevo, trabajo nuevo. Si este 2027 quieres cambiar de empleo, la inteligencia artificial puede ser tu mejor aliada: adaptar tu currículum a cada oferta en minutos, escribir cartas que no suenen a plantilla y ensayar la entrevista como si fuera real. Te lo enseño paso a paso.",
+      "visual_query": "job interview office",
+      "card": {
+        "layout": "steps",
+        "heading": "En esta guía",
+        "items": [
+          "CV a medida",
+          "Carta",
+          "Simulacro de entrevista"
+        ],
+        "icon": "💼"
+      },
+      "ai_video": "a young woman at a home desk in the morning confidently typing a resume on a laptop, coffee mug, natural light, cinematic"
+    },
+    {
+      "section": "El problema",
+      "narration": "¿Por qué hace falta? Porque tu currículum tiene muy poco tiempo para convencer. Según un estudio de seguimiento ocular del portal de empleo Ladders, los reclutadores dedican unos seis o siete segundos a un primer vistazo. Y muchas empresas usan además programas que filtran los currículum por palabras clave antes de que los lea una persona.",
+      "visual_query": "recruiter reading resume",
+      "card": {
+        "layout": "number",
+        "heading": "~7 s",
+        "items": [
+          "Primer vistazo a tu CV"
+        ],
+        "icon": "⏱️"
+      }
+    },
+    {
+      "section": "Requisitos",
+      "narration": "Qué necesitas: ChatGPT, Gemini o Claude, en su versión gratuita, tu currículum actual y la oferta de trabajo que te interesa. Y una regla de oro que repetiré: la IA te ayuda a contar mejor tu experiencia, nunca a inventarla.",
+      "visual_query": "laptop documents",
+      "card": {
+        "layout": "bullets",
+        "heading": "Lo que necesitas",
+        "items": [
+          "Un chat de IA",
+          "Tu CV",
+          "La oferta"
+        ],
+        "icon": "🧰"
+      }
+    },
+    {
+      "section": "Suscríbete",
+      "narration": "Si te gustan estas guías prácticas de IA, suscríbete a TecnoHistoria. Cada sábado hay una nueva.",
+      "visual_query": "subscribe",
+      "card": {
+        "layout": "title",
+        "heading": "Suscríbete",
+        "items": [
+          "Una guía cada sábado"
+        ],
+        "icon": "🔔"
+      }
+    },
+    {
+      "section": "Paso 1",
+      "narration": "Paso uno: adapta tu currículum a cada oferta. Pega la oferta y tu currículum, y pide: adapta mi CV a esta oferta, destaca lo más relevante y usa las palabras clave del anuncio, sin inventar nada que no esté en mi CV. Ese sin inventar nada es imprescindible.",
+      "visual_query": "resume document",
+      "card": {
+        "layout": "quote",
+        "heading": "«Sin inventar nada»",
+        "items": [
+          "La frase clave"
+        ],
+        "icon": "1️⃣"
+      }
+    },
+    {
+      "section": "Paso 1",
+      "narration": "Así tu CV habla el mismo idioma que la oferta. Si el anuncio pide gestión de proyectos y tú pusiste coordiné equipos, la IA te sugerirá reformularlo con esas palabras, que es lo que buscan tanto los programas de filtrado como las personas.",
+      "visual_query": "keywords highlight",
+      "card": {
+        "layout": "title",
+        "heading": "Habla su idioma",
+        "items": [
+          "Las palabras del anuncio"
+        ],
+        "icon": "🔑"
+      }
+    },
+    {
+      "section": "Paso 2",
+      "narration": "Paso dos: convierte tareas en logros. Pide: reescribe estos puntos como logros concretos y pregúntame los datos que te falten. Atendía clientes se convierte en gestioné unas cuarenta consultas diarias con una valoración media de cuatro coma ocho. Pero las cifras las pones tú, y deben ser reales.",
+      "visual_query": "achievement chart",
+      "card": {
+        "layout": "bullets",
+        "heading": "De tarea a logro",
+        "items": [
+          "Qué hiciste",
+          "Cuánto",
+          "Qué resultado"
+        ],
+        "icon": "2️⃣"
+      }
+    },
+    {
+      "section": "Paso 3",
+      "narration": "Paso tres: la carta de presentación. Pide un borrador corto, de tres párrafos, que explique por qué encajas en esa empresa concreta. Después, reescríbelo con tus palabras. Las cartas que suenan a inteligencia artificial se notan, y los reclutadores ven cientos.",
+      "visual_query": "writing letter",
+      "card": {
+        "layout": "steps",
+        "heading": "La carta",
+        "items": [
+          "Borrador de 3 párrafos",
+          "Para esa empresa",
+          "Reescríbela tú"
+        ],
+        "icon": "3️⃣"
+      }
+    },
+    {
+      "section": "Paso 4",
+      "narration": "Paso cuatro: investiga la empresa. Pide un resumen de lo que hace, sus productos y su sector, y que te dé las fuentes. Ábrelas y compruébalas: la IA puede equivocarse o tener datos antiguos. Llegar a la entrevista sabiendo de qué va la empresa marca la diferencia.",
+      "visual_query": "company building",
+      "card": {
+        "layout": "title",
+        "heading": "Investiga la empresa",
+        "items": [
+          "Y comprueba las fuentes"
+        ],
+        "icon": "4️⃣"
+      }
+    },
+    {
+      "section": "Paso 5",
+      "narration": "Paso cinco, el más potente: el simulacro de entrevista. Dile: eres el responsable de selección de esta empresa para este puesto. Hazme una entrevista de diez preguntas, de una en una, y al final dame una valoración sincera de mis respuestas.",
+      "visual_query": "interview two people",
+      "card": {
+        "layout": "quote",
+        "heading": "«Eres el seleccionador»",
+        "items": [
+          "Simulacro de entrevista"
+        ],
+        "icon": "5️⃣"
+      }
+    },
+    {
+      "section": "Paso 5",
+      "narration": "Hazlo con el modo de voz, hablando en voz alta, porque en la entrevista real también hablarás. Y pide que te enseñe el método STAR para responder: situación, tarea, acción y resultado. Es una forma muy usada de contar experiencias de forma clara y con ejemplos.",
+      "visual_query": "microphone voice",
+      "card": {
+        "layout": "steps",
+        "heading": "Método STAR",
+        "items": [
+          "Situación",
+          "Tarea",
+          "Acción",
+          "Resultado"
+        ],
+        "icon": "⭐"
+      }
+    },
+    {
+      "section": "Paso 5",
+      "narration": "Pídele también las preguntas difíciles: por qué dejaste tu último trabajo, cuál es tu mayor defecto o cuánto quieres cobrar. Ensayar las respuestas incómodas en casa hace que en la entrevista real no te pillen por sorpresa.",
+      "visual_query": "nervous candidate",
+      "card": {
+        "layout": "bullets",
+        "heading": "Preguntas difíciles",
+        "items": [
+          "¿Por qué te fuiste?",
+          "¿Tu mayor defecto?",
+          "¿Cuánto quieres cobrar?"
+        ],
+        "icon": "😬"
+      }
+    },
+    {
+      "section": "Paso 6",
+      "narration": "Paso seis: tu perfil profesional en internet, por ejemplo en LinkedIn. Pide tres versiones de un titular y de un resumen breve basados en tu currículum. Elige, mezcla y retoca. Y que sea coherente con tu CV.",
+      "visual_query": "professional profile",
+      "card": {
+        "layout": "title",
+        "heading": "Tu perfil online",
+        "items": [
+          "Titular y resumen"
+        ],
+        "icon": "6️⃣"
+      }
+    },
+    {
+      "section": "Errores comunes",
+      "narration": "Ahora, los errores más comunes. Uno: inventar. Si pones habilidades o cifras que no son tuyas, se notará en la entrevista o después. Dos: enviar textos genéricos sin revisar, llenos de frases vacías. Tres: no comprobar los datos que la IA da sobre la empresa.",
+      "visual_query": "mistake paper",
+      "card": {
+        "layout": "bullets",
+        "heading": "Errores",
+        "items": [
+          "Inventar",
+          "Textos genéricos",
+          "No comprobar"
+        ],
+        "icon": "❌"
+      }
+    },
+    {
+      "section": "Errores comunes",
+      "narration": "Y uno más, muy importante: cuida tus datos personales. No hace falta pegar tu DNI, tu dirección exacta ni datos de otras personas. Para que la IA te ayude, basta con tu experiencia y tu formación.",
+      "visual_query": "privacy lock",
+      "card": {
+        "layout": "title",
+        "heading": "Cuida tus datos",
+        "items": [
+          "Sin DNI ni dirección"
+        ],
+        "icon": "🔒"
+      }
+    },
+    {
+      "section": "Resumen",
+      "narration": "Resumen: CV adaptado a cada oferta sin inventar, logros con cifras reales, carta reescrita con tu voz, investigación de la empresa, simulacro de entrevista en voz alta y perfil online coherente. La IA hace el trabajo pesado; tú pones la verdad y la personalidad.",
+      "visual_query": "checklist",
+      "card": {
+        "layout": "steps",
+        "heading": "Los 6 pasos",
+        "items": [
+          "CV a medida",
+          "Logros",
+          "Carta",
+          "Empresa",
+          "Simulacro",
+          "Perfil"
+        ],
+        "icon": "✅"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Mucha suerte con la búsqueda. Si quieres aprovechar más la IA, tienes en el canal los trucos de ChatGPT que casi nadie usa. Y cuéntame en los comentarios: ¿cuál es la pregunta de entrevista que más te ha costado responder?",
+      "visual_query": "handshake job",
+      "card": {
+        "layout": "title",
+        "heading": "¡Mucha suerte!",
+        "items": [
+          "Cuéntamelo abajo"
+        ],
+        "icon": "🍀"
+      }
+    }
+  ]
+}

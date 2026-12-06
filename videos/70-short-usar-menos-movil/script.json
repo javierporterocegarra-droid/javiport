@@ -1,0 +1,103 @@
+{
+  "topic": "Tres ajustes del móvil para usarlo menos en el año nuevo: pantalla en escala de grises, notificaciones y límites de uso",
+  "title": "Propósito 2027: 3 ajustes para usar menos el móvil #Shorts",
+  "description": "Tres ajustes para usar menos el móvil: 1) pon la pantalla en escala de grises (en accesibilidad), 2) desactiva las notificaciones que no sean de personas y 3) pon límites de tiempo a las apps que más te enganchan (Bienestar digital en Android, Tiempo de uso en iPhone).\n\n¿Qué pasaría si vivieras un mes sin móvil? Lo vemos en TecnoHistoria.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "usar menos el movil",
+    "detox digital",
+    "trucos movil",
+    "bienestar digital",
+    "tiempo de uso",
+    "propositos de año nuevo",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#AñoNuevo",
+    "#TrucosMóvil",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Cuántas horas al día usas el móvil? Mira tu tiempo de uso y cuéntamelo 👇",
+  "sources": [
+    "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017"
+  ],
+  "publish_at": "2027-01-01T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "¿Tu propósito de este año es usar menos el móvil? Estos tres ajustes te lo ponen fácil.",
+      "visual_query": "new year resolution",
+      "card": {
+        "layout": "title",
+        "heading": "Propósito 2027",
+        "items": [
+          "Usar menos el móvil"
+        ],
+        "icon": "🎯"
+      }
+    },
+    {
+      "section": "Uno",
+      "narration": "Uno: pon la pantalla en escala de grises. Está en los ajustes de accesibilidad. Sin colores, el móvil engancha mucho menos.",
+      "visual_query": "grayscale phone",
+      "card": {
+        "layout": "title",
+        "heading": "Pantalla en grises",
+        "items": [
+          "Ajustes de accesibilidad"
+        ],
+        "icon": "⚫"
+      }
+    },
+    {
+      "section": "Dos",
+      "narration": "Dos: desactiva todas las notificaciones que no sean de personas. Las de juegos, tiendas y redes no son urgentes.",
+      "visual_query": "notifications off",
+      "card": {
+        "layout": "title",
+        "heading": "Solo avisos de personas",
+        "items": [
+          "Lo demás, fuera"
+        ],
+        "icon": "🔕"
+      }
+    },
+    {
+      "section": "Tres",
+      "narration": "Tres: pon límites de tiempo a las apps que más te enganchan, en Bienestar digital en Android o en Tiempo de uso en iPhone.",
+      "visual_query": "screen time settings",
+      "card": {
+        "layout": "steps",
+        "heading": "Límites",
+        "items": [
+          "Bienestar digital",
+          "Tiempo de uso"
+        ],
+        "icon": "⏳"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "¿Y si lo dejaras un mes entero? Lo que dice la ciencia, en el canal.",
+      "visual_query": "smartphone",
+      "card": {
+        "layout": "title",
+        "heading": "¿Un mes sin móvil?",
+        "items": [
+          "En el canal"
+        ],
+        "icon": "📵"
+      }
+    }
+  ],
+  "playlists": [
+    "ia"
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "topic": "Kodak inventó la cámara digital en 1975 y quebró en 2012: el dilema del negocio de los carretes y el contraste con Fujifilm",
+  "title": "Kodak inventó la cámara digital… y acabó en bancarrota",
+  "description": "Kodak inventó la cámara digital en 1975… y en 2012 se declaró en bancarrota. Este documental cuenta cómo el imperio de los carretes vio nacer el futuro en su propio laboratorio y por qué no supo sobrevivir a él.\n\nDesde George Eastman y su «usted aprieta el botón, nosotros hacemos el resto», la cámara Brownie de un dólar y el negocio de carretes y revelado, hasta Steven Sasson y su cámara de 0,01 megapíxeles, y la famosa reacción de sus jefes: «es bonito, pero no se lo cuentes a nadie».\n\nTambién desmontamos el mito: Kodak patentó, investigó e incluso vendió cámaras digitales con éxito. Su problema fue otro. Y lo comparamos con Fujifilm, que sobrevivió reinventándose en medicina, materiales y cosmética.\n\nSuscríbete a TecnoHistoria: un documental de historia de la tecnología cada martes.",
+  "tags": [
+    "kodak",
+    "historia de kodak",
+    "camara digital",
+    "steven sasson",
+    "kodak bancarrota",
+    "fujifilm",
+    "fotografia",
+    "historia de la fotografia",
+    "fracasos empresariales",
+    "historia de empresas",
+    "tecnohistoria",
+    "historia de la tecnología"
+  ],
+  "hashtags": [
+    "#Kodak",
+    "#Fotografía",
+    "#TecnoHistoria"
+  ],
+  "thumbnail_text": "Inventó su ruina",
+  "thumbnail_badge": "1975",
+  "thumbnail_icon": "📷",
+  "thumbnail_photo": "Kodak Brownie",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Todavía guardas fotos en papel o ya todo está en el móvil? 👇",
+  "playlists": [
+    "historias"
+  ],
+  "sources": [
+    "https://spectrum.ieee.org/first-digital-camera-history",
+    "https://en.wikipedia.org/wiki/Steven_Sasson",
+    "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/",
+    "https://www.businessinsider.in/tech/this-man-invented-the-digital-camera-in-1975-and-his-bosses-at-kodak-never-let-it-see-the-light-of-day/articleshow/48520882.cms",
+    "https://web-docs.stern.nyu.edu/management/strategyscience/Kodaks_Surprisingly_Long_Journey.pdf",
+    "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/",
+    "https://techradar.com/news/cameras/photography-video-capture/how-kodak-invented-the-digital-camera-in-1975-364822"
+  ],
+  "publish_at": "2026-12-29T18:00:00",
+  "tz": "Europe/Madrid",
+  "format": "long",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "Diciembre de 1975. En un laboratorio de Kodak, en Rochester, un ingeniero de veinticuatro años hace una foto con un aparato del tamaño de una tostadora. La imagen, en blanco y negro, tarda unos veinte segundos en grabarse en una cinta de casete. Acababa de nacer la primera cámara digital.",
+      "visual_query": "1970s laboratory",
+      "card": {
+        "layout": "number",
+        "heading": "1975",
+        "items": [
+          "La primera cámara digital"
+        ],
+        "icon": "📷"
+      },
+      "ai_video": "a young engineer in a 1970s laboratory with wooden desks and analog equipment holding a bulky boxy prototype camera, warm tungsten light, cinematic"
+    },
+    {
+      "section": "Gancho",
+      "narration": "La había inventado Kodak, la empresa que dominaba la fotografía en el mundo. Treinta y siete años después, en enero de 2012, Kodak se declaraba en bancarrota. Derrotada, precisamente, por la fotografía digital.",
+      "visual_query": "old film camera",
+      "card": {
+        "layout": "number",
+        "heading": "2012",
+        "items": [
+          "Kodak en bancarrota"
+        ],
+        "icon": "📉"
+      },
+      "photo": "Kodak Brownie",
+      "photo_caption": "Una cámara Kodak Brownie",
+      "ai_video": "an elderly man in a quiet living room looking at an old printed photo album, soft window light, cinematic"
+    },
+    {
+      "section": "La pregunta",
+      "narration": "¿Cómo puede una empresa inventar el futuro y morir por él? ¿De verdad Kodak escondió su propio invento? La respuesta es más interesante, y más incómoda, que el mito.",
+      "visual_query": "question mark",
+      "card": {
+        "layout": "title",
+        "heading": "¿Inventar el futuro…",
+        "items": [
+          "…y morir por él?"
+        ],
+        "icon": "🤔"
+      }
+    },
+    {
+      "section": "La promesa",
+      "narration": "En este documental vas a ver cómo Kodak se convirtió en un imperio, qué pasó con la cámara digital de 1975, por qué su rival Fujifilm sobrevivió y qué podemos aprender de todo ello.",
+      "visual_query": "photo film roll",
+      "card": {
+        "layout": "steps",
+        "heading": "Lo que vas a ver",
+        "items": [
+          "El imperio",
+          "El invento",
+          "La caída"
+        ],
+        "icon": "🧭"
+      }
+    },
+    {
+      "section": "Acto 1: el imperio",
+      "narration": "La historia empieza en 1888. George Eastman lanza una cámara sencilla con un eslogan genial: usted aprieta el botón, nosotros hacemos el resto. Comprabas la cámara cargada, hacías las fotos y la enviabas a Kodak, que te devolvía las copias y la cámara con un carrete nuevo.",
+      "visual_query": "George Eastman",
+      "card": {
+        "layout": "quote",
+        "heading": "«Usted aprieta el botón…»",
+        "items": [
+          "…nosotros hacemos el resto"
+        ],
+        "icon": "🔘"
+      },
+      "photo": "George Eastman 1890",
+      "photo_caption": "George Eastman"
+    },
+    {
+      "section": "Acto 1: el imperio",
+      "narration": "En 1900 llegó la Brownie, una cámara que costaba un dólar. La fotografía dejaba de ser cosa de profesionales y entraba en todas las casas. Kodak había inventado algo más que un producto: había inventado los recuerdos familiares.",
+      "visual_query": "Kodak Brownie camera",
+      "card": {
+        "layout": "number",
+        "heading": "1 $",
+        "items": [
+          "La cámara Brownie (1900)"
+        ],
+        "icon": "🏠"
+      },
+      "photo": "Kodak Brownie",
+      "photo_caption": "La Kodak Brownie"
+    },
+    {
+      "section": "Acto 1: el imperio",
+      "narration": "Y aquí está la clave del negocio: Kodak no ganaba el dinero con las cámaras, sino con los carretes, el revelado y el papel fotográfico. Cada foto que hacías era dinero para Kodak. Un modelo parecido al de las impresoras y la tinta.",
+      "visual_query": "film rolls",
+      "card": {
+        "layout": "bullets",
+        "heading": "El negocio de Kodak",
+        "items": [
+          "Cámaras baratas",
+          "Carretes",
+          "Revelado y papel"
+        ],
+        "icon": "🎞️"
+      }
+    },
+    {
+      "section": "Acto 1: el imperio",
+      "narration": "Kodak también dominó el color. Su película Kodachrome, lanzada en los años treinta, dio color a millones de recuerdos familiares y a fotos famosas de revistas. Era tan icónica que Paul Simon le dedicó una canción en 1973.",
+      "visual_query": "vintage color slides",
+      "card": {
+        "layout": "title",
+        "heading": "Kodachrome",
+        "items": [
+          "El color de una época"
+        ],
+        "icon": "🌈"
+      }
+    },
+    {
+      "section": "Acto 1: el imperio",
+      "narration": "Durante décadas, Kodak fue casi sinónimo de fotografía. Según se ha publicado muchas veces, a mediados de los setenta vendía alrededor del noventa por ciento de los carretes de Estados Unidos. Un momento especial era, literalmente, un momento Kodak.",
+      "visual_query": "photo shop 1970s",
+      "card": {
+        "layout": "number",
+        "heading": "~90 %",
+        "items": [
+          "De los carretes en EE. UU."
+        ],
+        "icon": "👑"
+      }
+    },
+    {
+      "section": "Suscríbete",
+      "narration": "Si te gustan estas historias de empresas que lo tenían todo, suscríbete a TecnoHistoria. Cada martes hay un documental nuevo.",
+      "visual_query": "subscribe",
+      "card": {
+        "layout": "title",
+        "heading": "Suscríbete",
+        "items": [
+          "Un documental cada martes"
+        ],
+        "icon": "🔔"
+      }
+    },
+    {
+      "section": "Acto 2: el invento",
+      "narration": "Volvamos a 1975. El ingeniero se llamaba Steven Sasson. Le habían encargado algo vago: ver si un nuevo tipo de sensor electrónico, el CCD, servía para algo. Sasson construyó una cámara que pesaba unos tres kilos y medio.",
+      "visual_query": "Steven Sasson",
+      "card": {
+        "layout": "title",
+        "heading": "Steven Sasson",
+        "items": [
+          "El inventor"
+        ],
+        "icon": "🔬"
+      },
+      "photo": "Steven Sasson",
+      "photo_caption": "Steven Sasson"
+    },
+    {
+      "section": "Acto 2: el invento",
+      "narration": "Su resolución era de cien por cien píxeles: una centésima de megapíxel. Un móvil actual tiene cientos o miles de veces más. Para ver la foto había que llevar la cinta a otro aparato y conectarlo a un televisor.",
+      "visual_query": "pixel grid",
+      "card": {
+        "layout": "number",
+        "heading": "0,01 MP",
+        "items": [
+          "100 x 100 píxeles"
+        ],
+        "icon": "🔲"
+      }
+    },
+    {
+      "section": "Acto 2: el invento",
+      "narration": "Sasson enseñó su invento a los directivos. Según contó él mismo años después al New York Times, la reacción fue algo así como: es muy bonito, pero no se lo cuentes a nadie.",
+      "visual_query": "executive meeting 1970s",
+      "card": {
+        "layout": "quote",
+        "heading": "«Es bonito, pero no lo cuentes»",
+        "items": [
+          "Según Steven Sasson"
+        ],
+        "icon": "🤫"
+      }
+    },
+    {
+      "section": "Acto 2: el invento",
+      "narration": "Para la época era un logro asombroso. Pero como producto parecía un juguete: lento, pesado, con fotos borrosas en blanco y negro. Nadie podía imaginar entonces que, décadas después, cada persona llevaría una cámara digital en el bolsillo.",
+      "visual_query": "old electronics",
+      "card": {
+        "layout": "bullets",
+        "heading": "Parecía un juguete",
+        "items": [
+          "Lento",
+          "Pesado",
+          "Fotos borrosas"
+        ],
+        "icon": "🧸"
+      }
+    },
+    {
+      "section": "Acto 2: el invento",
+      "narration": "¿Por qué? Porque una cámara sin carrete amenazaba justo el negocio que daba dinero a Kodak. Hacer fotos sin película significaba no vender película, no revelar y no imprimir.",
+      "visual_query": "film negative",
+      "card": {
+        "layout": "title",
+        "heading": "El dilema",
+        "items": [
+          "Sin carrete, no hay negocio"
+        ],
+        "icon": "⚖️"
+      }
+    },
+    {
+      "section": "Acto 2: el aviso",
+      "narration": "Y no fue por falta de avisos. Según se ha contado en estudios sobre la empresa, a principios de los ochenta un análisis interno de mercado ya concluía que lo digital acabaría sustituyendo a la película, aunque Kodak tendría unos años para prepararse.",
+      "visual_query": "report document",
+      "card": {
+        "layout": "title",
+        "heading": "El aviso de los 80",
+        "items": [
+          "Lo digital llegaría"
+        ],
+        "icon": "⏰"
+      }
+    },
+    {
+      "section": "Dato sorpresa",
+      "narration": "Y aquí viene el dato que desmonta el mito: Kodak no ignoró del todo lo digital. Patentó la tecnología, investigó durante años y, según varias fuentes, ganó mucho dinero con sus patentes de cámara digital, cobrando a otros fabricantes hasta que caducaron hacia 2007.",
+      "visual_query": "patent document",
+      "card": {
+        "layout": "title",
+        "heading": "Kodak no se durmió",
+        "items": [
+          "Patentó y cobró"
+        ],
+        "icon": "📜"
+      }
+    },
+    {
+      "section": "Dato sorpresa",
+      "narration": "Incluso llegó a vender cámaras digitales con mucho éxito: a mediados de los dos mil, Kodak estuvo entre los mayores vendedores de cámaras digitales en Estados Unidos. El problema no fue no ver el futuro.",
+      "visual_query": "digital camera",
+      "card": {
+        "layout": "title",
+        "heading": "Vendía cámaras digitales",
+        "items": [
+          "Y con éxito"
+        ],
+        "icon": "📸"
+      }
+    },
+    {
+      "section": "Acto 3: la caída",
+      "narration": "El problema fue que en lo digital no había carretes. Una cámara digital se vende una vez, con poco margen. Las fotos ya no se imprimían: se veían en pantalla, se compartían por internet. El negocio de cada foto, la mina de oro de Kodak, desaparecía.",
+      "visual_query": "photo prints",
+      "card": {
+        "layout": "bullets",
+        "heading": "Lo que se perdió",
+        "items": [
+          "Carretes",
+          "Revelado",
+          "Copias en papel"
+        ],
+        "icon": "💸"
+      }
+    },
+    {
+      "section": "Acto 3: la caída",
+      "narration": "Y luego llegó el golpe final: el teléfono móvil con cámara. Primero fueron cámaras malas, pero cada año mejores. Cuando el móvil se convirtió en la cámara que todo el mundo llevaba encima, también las cámaras digitales compactas empezaron a hundirse.",
+      "visual_query": "smartphone camera",
+      "card": {
+        "layout": "title",
+        "heading": "El móvil se lo comió todo",
+        "items": [
+          "Incluso las cámaras digitales"
+        ],
+        "icon": "📱"
+      }
+    },
+    {
+      "section": "Acto 3: la caída",
+      "narration": "Las señales del final se acumulaban. En 2009, Kodak dejó de fabricar la mítica Kodachrome, después de más de setenta años. Las tiendas de revelado cerraban en todas las ciudades, y con ellas la parte más rentable del negocio.",
+      "visual_query": "closed photo shop",
+      "card": {
+        "layout": "number",
+        "heading": "2009",
+        "items": [
+          "Adiós a Kodachrome"
+        ],
+        "icon": "🎞️"
+      }
+    },
+    {
+      "section": "Acto 3: la caída",
+      "narration": "Kodak intentó reinventarse con impresoras domésticas y otros negocios, pero no fue suficiente. En enero de 2012 se acogió a la ley de bancarrotas de Estados Unidos. Salió de ella en 2013, mucho más pequeña, centrada en impresión comercial y otros productos.",
+      "visual_query": "empty factory",
+      "card": {
+        "layout": "number",
+        "heading": "Enero 2012",
+        "items": [
+          "Kodak en bancarrota"
+        ],
+        "icon": "🏚️"
+      }
+    },
+    {
+      "section": "El contraste",
+      "narration": "Y ahora, el contraste. Fujifilm, su gran rival japonés, vivía del mismo negocio de los carretes y sufrió el mismo terremoto. Pero reaccionó de otra forma: buscó dónde podía aprovechar lo que sabía de química, películas y capas finísimas.",
+      "visual_query": "Fujifilm headquarters",
+      "card": {
+        "layout": "title",
+        "heading": "Fujifilm",
+        "items": [
+          "El mismo golpe"
+        ],
+        "icon": "🗾"
+      }
+    },
+    {
+      "section": "El contraste",
+      "narration": "Fujifilm entró en la imagen médica, en materiales para pantallas, en productos farmacéuticos e incluso en cosmética para la piel, usando su experiencia con el colágeno, un componente de las películas fotográficas. Hoy sigue siendo una gran empresa.",
+      "visual_query": "medical imaging",
+      "card": {
+        "layout": "bullets",
+        "heading": "La reinvención de Fujifilm",
+        "items": [
+          "Imagen médica",
+          "Materiales",
+          "Farmacia y cosmética"
+        ],
+        "icon": "🧪"
+      }
+    },
+    {
+      "section": "El contraste",
+      "narration": "Fujifilm incluso encontró un éxito inesperado en la nostalgia: sus cámaras instantáneas Instax, que imprimen la foto al momento, se convirtieron en un fenómeno entre los jóvenes. A veces, el pasado también es un negocio, si sabes venderlo.",
+      "visual_query": "instant camera photos",
+      "card": {
+        "layout": "title",
+        "heading": "Instax",
+        "items": [
+          "La nostalgia vende"
+        ],
+        "icon": "🖼️"
+      }
+    },
+    {
+      "section": "La lección",
+      "narration": "Mi lección: Kodak no cayó por no inventar lo digital, sino porque su negocio vivía de algo que lo digital eliminaba, y no encontró a tiempo otra mina de oro. Fujifilm se preguntó qué sabía hacer, no qué vendía.",
+      "visual_query": "light bulb",
+      "card": {
+        "layout": "quote",
+        "heading": "¿Qué sabes hacer?",
+        "items": [
+          "No solo qué vendes"
+        ],
+        "icon": "💡"
+      }
+    },
+    {
+      "section": "La lección",
+      "narration": "Es la misma historia que vimos con Nokia y con Blockbuster: el peligro no es no ver el cambio, es tener tanto que perder que no te atreves a cambiar.",
+      "visual_query": "pattern",
+      "card": {
+        "layout": "bullets",
+        "heading": "El patrón",
+        "items": [
+          "Nokia",
+          "Blockbuster",
+          "Kodak"
+        ],
+        "icon": "🔁"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Si quieres ver el caso contrario, una empresa que se atrevió a tirarlo casi todo y se salvó, tienes en el canal cómo Steve Jobs rescató a Apple. Y cuéntame en los comentarios: ¿todavía guardas fotos en papel o ya todo está en el móvil?",
+      "visual_query": "photo album",
+      "card": {
+        "layout": "title",
+        "heading": "¿Fotos en papel?",
+        "items": [
+          "Cuéntamelo abajo"
+        ],
+        "icon": "💬"
+      }
+    }
+  ]
+}

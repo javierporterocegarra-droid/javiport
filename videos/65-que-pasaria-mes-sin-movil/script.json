@@ -1,0 +1,347 @@
+{
+  "topic": "¿Qué pasaría si vivieras un mes sin smartphone? Semana a semana, el experimento de PNAS Nexus 2025 y una versión realista",
+  "title": "¿Qué pasaría si vivieras un mes sin móvil? (lo que dice la ciencia)",
+  "description": "¿Qué pasaría si vivieras un mes sin smartphone? Un propósito de año nuevo puesto a prueba con datos.\n\nVemos qué pasaría semana a semana y qué dice uno de los mayores experimentos recientes: un estudio publicado en 2025 en PNAS Nexus en el que cientos de personas bloquearon el internet de su móvil durante dos semanas. Su tiempo de pantalla bajó de unos 314 a 161 minutos al día, y el 91 % mejoró en salud mental, bienestar o atención. También explicamos sus limitaciones.\n\nY al final, una versión realista para 2026: qué quitar, qué dejar y trucos sencillos para usar menos el móvil sin desaparecer del mundo.\n\nSuscríbete a TecnoHistoria para más «¿qué pasaría si…?» con datos. ¡Feliz año nuevo!",
+  "tags": [
+    "que pasaria si",
+    "un mes sin movil",
+    "sin smartphone",
+    "detox digital",
+    "adiccion al movil",
+    "tiempo de pantalla",
+    "propositos de año nuevo",
+    "salud mental",
+    "atencion",
+    "tecnohistoria"
+  ],
+  "hashtags": [
+    "#QuéPasaríaSi",
+    "#DetoxDigital",
+    "#TecnoHistoria"
+  ],
+  "thumbnail_text": "¿Un mes sin móvil?",
+  "thumbnail_badge": "-50 %",
+  "thumbnail_icon": "📵",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Aguantarías un mes sin smartphone? ¿Qué app te costaría más dejar? 👇",
+  "playlists": [
+    "quepasaria"
+  ],
+  "sources": [
+    "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017",
+    "https://www.eurekalert.org/news-releases/1073052",
+    "https://news.mccombs.utexas.edu/research/to-be-happier-take-a-vacation-from-your-smartphone/",
+    "https://www.news-medical.net/news/20250219/Blocking-mobile-internet-for-two-weeks-improves-mental-health-and-well-being.aspx"
+  ],
+  "publish_at": "2026-12-31T18:00:00",
+  "tz": "Europe/Madrid",
+  "format": "long",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "Es Nochevieja y estás pensando en tus propósitos de año nuevo. ¿Y si uno fuera este: un mes entero sin smartphone? Sin redes, sin WhatsApp, sin mapas. ¿Qué te pasaría de verdad? La ciencia tiene alguna pista sorprendente.",
+      "visual_query": "new year eve",
+      "card": {
+        "layout": "title",
+        "heading": "Un mes sin móvil",
+        "items": [
+          "¿Te atreves?"
+        ],
+        "icon": "📵"
+      },
+      "ai_video": "a young woman putting her smartphone inside a wooden drawer and closing it, then smiling, cozy apartment, warm light, cinematic"
+    },
+    {
+      "section": "La promesa",
+      "narration": "En este vídeo vamos a ver qué pasaría semana a semana, qué dice el mayor experimento reciente sobre dejar el internet del móvil, qué cosas se complicarían de verdad y cómo hacer una versión realista sin desaparecer del mundo.",
+      "visual_query": "calendar",
+      "card": {
+        "layout": "steps",
+        "heading": "Lo que vas a ver",
+        "items": [
+          "Semana a semana",
+          "El experimento",
+          "La versión realista"
+        ],
+        "icon": "🧭"
+      },
+      "ai_video": "a man sitting on a park bench reading a paper book in the afternoon, people walking by, natural light, cinematic"
+    },
+    {
+      "section": "Suscríbete",
+      "narration": "Si te gustan estos experimentos de qué pasaría si, suscríbete a TecnoHistoria. Hay uno nuevo cada semana.",
+      "visual_query": "subscribe",
+      "card": {
+        "layout": "title",
+        "heading": "Suscríbete",
+        "items": [
+          "Uno nuevo cada semana"
+        ],
+        "icon": "🔔"
+      }
+    },
+    {
+      "section": "Día 1",
+      "narration": "Día uno. Lo primero que notas es la mano. Buscas el móvil en el bolsillo decenas de veces sin darte cuenta: en la cola del supermercado, en el ascensor, al despertarte. Es un gesto automático, como rascarte.",
+      "visual_query": "person reaching pocket",
+      "card": {
+        "layout": "title",
+        "heading": "Día 1",
+        "items": [
+          "La mano busca el móvil"
+        ],
+        "icon": "✋"
+      }
+    },
+    {
+      "section": "Día 1",
+      "narration": "Y aparece una sensación incómoda: el miedo a perderte algo. Qué estará pasando en el grupo de la familia, qué habrán publicado tus amigos, qué noticias habrá. Tiene nombre en inglés: FOMO, el miedo a quedarse fuera.",
+      "visual_query": "anxious person",
+      "card": {
+        "layout": "quote",
+        "heading": "FOMO",
+        "items": [
+          "El miedo a perderte algo"
+        ],
+        "icon": "😰"
+      }
+    },
+    {
+      "section": "Semana 1",
+      "narration": "Primera semana. Los problemas prácticos llegan rápido. ¿Cómo pagas si usabas el móvil? ¿Cómo entras al banco, que te pide un código en una app? ¿Cómo llegas a un sitio nuevo sin mapa? Descubres cuántas cosas cotidianas dependen ya del smartphone.",
+      "visual_query": "paying card shop",
+      "card": {
+        "layout": "bullets",
+        "heading": "Problemas prácticos",
+        "items": [
+          "Pagos",
+          "Banco y códigos",
+          "Mapas"
+        ],
+        "icon": "🧩"
+      }
+    },
+    {
+      "section": "Semana 1",
+      "narration": "Y vuelves a objetos que casi habías olvidado: un reloj de pulsera para saber la hora, una libreta para apuntar cosas, un despertador de verdad y, si viajas, un mapa. Cada uno hace una sola cosa, y precisamente por eso no te distraen.",
+      "visual_query": "notebook watch desk",
+      "card": {
+        "layout": "bullets",
+        "heading": "Objetos que vuelven",
+        "items": [
+          "Reloj",
+          "Libreta",
+          "Despertador",
+          "Mapa"
+        ],
+        "icon": "⌚"
+      }
+    },
+    {
+      "section": "Semana 1",
+      "narration": "Pero también pasa algo curioso: el aburrimiento vuelve. Esos minutos muertos que antes llenabas mirando la pantalla ahora están vacíos. Y en ese vacío, la mente empieza a divagar, a pensar, a recordar.",
+      "visual_query": "person looking window",
+      "card": {
+        "layout": "title",
+        "heading": "Vuelve el aburrimiento",
+        "items": [
+          "Y la mente divaga"
+        ],
+        "icon": "☁️"
+      }
+    },
+    {
+      "section": "El experimento",
+      "narration": "¿Y qué dice la ciencia? En 2025 se publicó en la revista PNAS Nexus uno de los experimentos más grandes sobre el tema. Varios cientos de personas en Estados Unidos aceptaron bloquear el internet de su móvil durante dos semanas con una aplicación. Podían seguir llamando y enviando SMS, pero nada más.",
+      "visual_query": "smartphone blocked",
+      "card": {
+        "layout": "number",
+        "heading": "2 semanas",
+        "items": [
+          "Sin internet en el móvil"
+        ],
+        "icon": "🧪"
+      }
+    },
+    {
+      "section": "El experimento",
+      "narration": "Los resultados sorprendieron. Su tiempo de pantalla bajó de unos trescientos catorce minutos al día a unos ciento sesenta y uno. Y según los investigadores, el noventa y uno por ciento mejoró en al menos uno de estos tres aspectos: salud mental, bienestar o capacidad de atención.",
+      "visual_query": "phone screen time",
+      "card": {
+        "layout": "chart",
+        "heading": "Minutos de pantalla al día",
+        "items": [
+          "Antes: 314",
+          "Durante: 161"
+        ],
+        "icon": "📉"
+      }
+    },
+    {
+      "section": "Dato sorpresa",
+      "narration": "Y aquí está el dato que más llamó la atención: según el propio artículo, la mejora en la atención fue comparable a ser unos diez años más joven, y la mejora en salud mental superó a la que suelen mostrar los antidepresivos en estudios.",
+      "visual_query": "brain focus",
+      "card": {
+        "layout": "quote",
+        "heading": "«Diez años más joven»",
+        "items": [
+          "En atención, según el estudio"
+        ],
+        "icon": "🧠"
+      }
+    },
+    {
+      "section": "El experimento",
+      "narration": "Pero ojo con las letras pequeñas. Muchos participantes no aguantaron: solo una parte cumplió el bloqueo al pie de la letra. Y sabían que el estudio iba sobre el móvil, lo que puede influir. Es un resultado prometedor, no una verdad absoluta.",
+      "visual_query": "magnifying glass",
+      "card": {
+        "layout": "bullets",
+        "heading": "Letra pequeña",
+        "items": [
+          "Muchos no aguantaron",
+          "Sabían de qué iba",
+          "Prometedor, no definitivo"
+        ],
+        "icon": "🔍"
+      }
+    },
+    {
+      "section": "El experimento",
+      "narration": "Lo interesante es que no les quitaron el teléfono: seguían pudiendo llamar y enviar mensajes de texto. Solo perdieron lo que hace del móvil una máquina de distracción infinita: redes sociales, vídeos, noticias y aplicaciones conectadas.",
+      "visual_query": "old mobile phone",
+      "card": {
+        "layout": "title",
+        "heading": "No quitaron el teléfono",
+        "items": [
+          "Solo el internet"
+        ],
+        "icon": "📞"
+      }
+    },
+    {
+      "section": "Semana 2",
+      "narration": "Volvamos al experimento del mes. Segunda semana. Según los investigadores, quienes más sufrían el miedo a perderse algo fueron los que más mejoraron. Empiezas a dormir mejor porque no miras la pantalla en la cama, y a recordar más lo que lees.",
+      "visual_query": "sleeping bedroom",
+      "card": {
+        "layout": "bullets",
+        "heading": "Semana 2",
+        "items": [
+          "Mejor sueño",
+          "Más memoria",
+          "Menos ansiedad"
+        ],
+        "icon": "😴"
+      }
+    },
+    {
+      "section": "Semana 3",
+      "narration": "Tercera semana. Cambian las relaciones. Hablas más con quien tienes delante. Algunos amigos se acostumbran a llamarte en vez de escribirte. Y otros, sinceramente, desaparecen un poco: descubres quién estaba solo en tu pantalla.",
+      "visual_query": "friends talking coffee",
+      "card": {
+        "layout": "title",
+        "heading": "Semana 3",
+        "items": [
+          "Cambian las relaciones"
+        ],
+        "icon": "🤝"
+      }
+    },
+    {
+      "section": "Semana 4",
+      "narration": "Cuarta semana. El hábito se ha roto. Ya no buscas el móvil cada minuto. Y aquí está la parte interesante: en el estudio, parte de las mejoras se mantuvieron incluso después de recuperar el internet del móvil.",
+      "visual_query": "free person nature",
+      "card": {
+        "layout": "title",
+        "heading": "Semana 4",
+        "items": [
+          "El hábito se rompe"
+        ],
+        "icon": "🔓"
+      }
+    },
+    {
+      "section": "Semana 4",
+      "narration": "Antes de empezar un reto así, avisa a tu entorno. Explica a tu familia, tus amigos y tu trabajo cómo localizarte, por ejemplo con una llamada o en el correo del ordenador. Así evitas preocupaciones y te sientes menos tentado de volver al móvil para comprobar si alguien te busca.",
+      "visual_query": "family conversation",
+      "card": {
+        "layout": "steps",
+        "heading": "Antes de empezar",
+        "items": [
+          "Avisa a tu entorno",
+          "Di cómo localizarte"
+        ],
+        "icon": "📣"
+      }
+    },
+    {
+      "section": "Lo difícil",
+      "narration": "Pero seamos realistas: en 2026, un mes sin smartphone puede ser complicado o imposible para mucha gente. El trabajo, los hijos, el banco, la autenticación en dos pasos o los billetes de transporte dependen del móvil. No hace falta irse al extremo.",
+      "visual_query": "busy city commuter",
+      "card": {
+        "layout": "title",
+        "heading": "Seamos realistas",
+        "items": [
+          "El extremo no hace falta"
+        ],
+        "icon": "⚖️"
+      }
+    },
+    {
+      "section": "La versión realista",
+      "narration": "La versión realista, inspirada en el propio experimento: no quites el teléfono, quita el internet del móvil o las apps que más te enganchan. Deja llamadas, mensajes y lo imprescindible, como el banco o los mapas para emergencias.",
+      "visual_query": "phone settings",
+      "card": {
+        "layout": "steps",
+        "heading": "Versión realista",
+        "items": [
+          "Quita lo que engancha",
+          "Deja llamadas y SMS",
+          "Lo imprescindible, sí"
+        ],
+        "icon": "✅"
+      }
+    },
+    {
+      "section": "La versión realista",
+      "narration": "Más trucos: deja el móvil fuera del dormitorio y usa un despertador normal, pon la pantalla en blanco y negro para que sea menos atractiva, y desactiva todas las notificaciones que no sean de personas.",
+      "visual_query": "alarm clock bedroom",
+      "card": {
+        "layout": "bullets",
+        "heading": "Trucos",
+        "items": [
+          "Fuera del dormitorio",
+          "Pantalla en grises",
+          "Solo avisos de personas"
+        ],
+        "icon": "🛏️"
+      }
+    },
+    {
+      "section": "La lección",
+      "narration": "Mi conclusión: un mes sin smartphone no te cambiaría la vida por arte de magia, pero los datos sugieren que reducir su uso puede mejorar cómo te sientes y cómo te concentras. Y lo mejor: no necesitas un mes. Dos semanas, o incluso una hora al día sin él, ya son un buen comienzo.",
+      "visual_query": "light bulb",
+      "card": {
+        "layout": "quote",
+        "heading": "Menos pantalla",
+        "items": [
+          "Más atención"
+        ],
+        "icon": "💡"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Feliz año nuevo desde TecnoHistoria. Si quieres otro qué pasaría si, tienes en el canal qué pasaría si el GPS dejara de funcionar. Y cuéntame en los comentarios: ¿aguantarías un mes sin smartphone?",
+      "visual_query": "fireworks",
+      "card": {
+        "layout": "title",
+        "heading": "¿Aguantarías?",
+        "items": [
+          "Feliz año nuevo"
+        ],
+        "icon": "🎆"
+      }
+    }
+  ]
+}

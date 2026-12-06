@@ -1,0 +1,104 @@
+{
+  "topic": "La primera cámara digital la inventó Kodak en 1975: 0,01 megapíxeles y unos 3,6 kilos",
+  "title": "La primera cámara digital tenía 0,01 megapíxeles #Shorts",
+  "description": "En 1975, el ingeniero de Kodak Steven Sasson construyó la primera cámara digital: pesaba unos 3,6 kilos, tenía 100 x 100 píxeles y guardaba la foto en una cinta de casete. Sus jefes, según contó él mismo, le dijeron: «es bonito, pero no se lo cuentes a nadie».\n\nLa historia completa de Kodak, en el documental de TecnoHistoria.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "kodak",
+    "primera camara digital",
+    "steven sasson",
+    "historia de la fotografia",
+    "curiosidades tecnologia",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#Kodak",
+    "#Fotografía",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Cuál fue tu primera cámara digital? 📷👇",
+  "sources": [
+    "https://spectrum.ieee.org/first-digital-camera-history",
+    "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/"
+  ],
+  "publish_at": "2026-12-30T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Giro",
+      "narration": "La primera cámara digital pesaba más de tres kilos y la inventó la empresa que vendía carretes.",
+      "visual_query": "vintage camera",
+      "card": {
+        "layout": "title",
+        "heading": "La primera cámara digital",
+        "items": [
+          "La inventó Kodak"
+        ],
+        "icon": "📷"
+      }
+    },
+    {
+      "section": "El aparato",
+      "narration": "En 1975, el ingeniero de Kodak Steven Sasson construyó un aparato del tamaño de una tostadora.",
+      "visual_query": "Steven Sasson",
+      "card": {
+        "layout": "number",
+        "heading": "1975",
+        "items": [
+          "Steven Sasson, Kodak"
+        ],
+        "icon": "🔬"
+      },
+      "photo": "Steven Sasson",
+      "photo_caption": "Steven Sasson"
+    },
+    {
+      "section": "Las cifras",
+      "narration": "Tenía cien por cien píxeles, una centésima de megapíxel, y guardaba cada foto en una cinta de casete.",
+      "visual_query": "cassette tape",
+      "card": {
+        "layout": "number",
+        "heading": "0,01 MP",
+        "items": [
+          "100 x 100 píxeles"
+        ],
+        "icon": "🔲"
+      }
+    },
+    {
+      "section": "La reacción",
+      "narration": "Según contó él mismo, sus jefes le dijeron: es bonito, pero no se lo cuentes a nadie. Vendían carretes.",
+      "visual_query": "executive office",
+      "card": {
+        "layout": "quote",
+        "heading": "«No se lo cuentes a nadie»",
+        "items": [
+          "Según Sasson"
+        ],
+        "icon": "🤫"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Treinta y siete años después, Kodak quebró. La historia completa, en el canal.",
+      "visual_query": "movie",
+      "card": {
+        "layout": "title",
+        "heading": "La historia completa",
+        "items": [
+          "En el canal"
+        ],
+        "icon": "🎬"
+      }
+    }
+  ],
+  "playlists": [
+    "historias"
+  ]
+}
