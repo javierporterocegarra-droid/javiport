@@ -23,8 +23,7 @@
   "thumbnail_query": "",
   "pinned_comment": "¿Recuerdas la Nochevieja de 1999? ¿Tenías miedo al efecto 2000? 👇",
   "sources": [
-    "https://en.wikipedia.org/wiki/Year_2000_problem",
-    "https://education.nationalgeographic.org/resource/Y2K-bug/"
+    "https://en.wikipedia.org/wiki/Year_2000_problem"
   ],
   "publish_at": "2026-12-31T13:00:00",
   "tz": "Europe/Madrid",

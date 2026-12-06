@@ -23,9 +23,7 @@
   "thumbnail_photo": "",
   "thumbnail_query": "",
   "pinned_comment": "¿Qué experto le pedirías a la IA que fuera? 👇",
-  "sources": [
-    "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
-  ],
+  "sources": [],
   "publish_at": "2026-12-28T13:00:00",
   "tz": "Europe/Madrid",
   "format": "short",
