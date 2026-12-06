@@ -1,0 +1,104 @@
+{
+  "topic": "Truco de ChatGPT: empezar con «actúa como…» un experto para obtener respuestas más útiles",
+  "title": "El truco del «actúa como…» en ChatGPT #Shorts",
+  "description": "Empieza tus mensajes a ChatGPT, Gemini o Claude con «actúa como…» un experto concreto (un entrenador, un profesor de inglés, un asesor de viajes) y añade tu situación. Las respuestas serán mucho más útiles y concretas. Para salud, dinero o temas legales, consulta siempre a un profesional.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "truco chatgpt",
+    "prompts",
+    "chatgpt",
+    "inteligencia artificial",
+    "trucos ia",
+    "actua como",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#ChatGPT",
+    "#IA",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Qué experto le pedirías a la IA que fuera? 👇",
+  "sources": [],
+  "publish_at": "2026-12-28T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "Dos palabras que cambian por completo las respuestas de ChatGPT: actúa como.",
+      "visual_query": "laptop chat",
+      "card": {
+        "layout": "quote",
+        "heading": "«Actúa como…»",
+        "items": [
+          "Dos palabras mágicas"
+        ],
+        "icon": "🎭"
+      }
+    },
+    {
+      "section": "Sin truco",
+      "narration": "Si preguntas cómo empiezo a correr, te dará una lista genérica que vale para cualquiera.",
+      "visual_query": "running shoes",
+      "card": {
+        "layout": "title",
+        "heading": "Sin truco",
+        "items": [
+          "Respuesta genérica"
+        ],
+        "icon": "😐"
+      }
+    },
+    {
+      "section": "Con truco",
+      "narration": "Prueba: actúa como un entrenador personal. Tengo cuarenta años, no hago deporte y tengo veinte minutos al día. Hazme un plan de cuatro semanas.",
+      "visual_query": "personal trainer",
+      "card": {
+        "layout": "steps",
+        "heading": "Con truco",
+        "items": [
+          "Un experto",
+          "Tu situación",
+          "Lo que quieres"
+        ],
+        "icon": "🏃"
+      }
+    },
+    {
+      "section": "Resultado",
+      "narration": "La respuesta cambia de nivel: concreta, adaptada a ti y en el formato que pediste. Funciona igual con un profesor de idiomas o un guía de viajes.",
+      "visual_query": "happy person",
+      "card": {
+        "layout": "bullets",
+        "heading": "Funciona con",
+        "items": [
+          "Entrenador",
+          "Profesor de idiomas",
+          "Guía de viajes"
+        ],
+        "icon": "✨"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Para salud, dinero o temas legales, consulta siempre a un profesional. Más trucos de IA, en el canal.",
+      "visual_query": "artificial intelligence",
+      "card": {
+        "layout": "title",
+        "heading": "Más trucos",
+        "items": [
+          "En el canal"
+        ],
+        "icon": "🤖"
+      }
+    }
+  ],
+  "playlists": [
+    "ia"
+  ]
+}

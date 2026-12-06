@@ -18,7 +18,7 @@ Formato sugerido: **L** = vídeo largo, **S** = Short, **Q** = «¿qué pasaría
 7. [x] ¿Qué pasaría si se cortaran los cables submarinos de internet? — `49-que-pasaria-cables-submarinos`
 8. [x] ¿Qué pasaría si el GPS dejara de funcionar un día? — `57-que-pasaria-gps`
 9. [ ] ¿Qué pasaría si la IA hiciera todos los trabajos de oficina?
-10. [ ] ¿Qué pasaría si vivieras un mes sin móvil?
+10. [x] ¿Qué pasaría si vivieras un mes sin móvil? — `65-que-pasaria-mes-sin-movil`
 
 ### Guías y trucos de IA (L sábado / S)
 11. [x] Trucos de ChatGPT que casi nadie usa (2026) — ~139k — `43-trucos-chatgpt`
@@ -31,7 +31,7 @@ Formato sugerido: **L** = vídeo largo, **S** = Short, **Q** = «¿qué pasaría
 18. [ ] Cómo funciona ChatGPT por dentro, explicado fácil — ~39k
 19. [ ] Cómo ganar dinero con IA: lo que funciona y lo que es humo — ~38k
 20. [ ] ChatGPT, Claude o Gemini: cuál usar para cada cosa — ~31k
-21. [ ] IA para buscar trabajo: CV, carta y entrevista — ~24k
+21. [x] IA para buscar trabajo: CV, carta y entrevista — ~24k — `66-ia-buscar-trabajo`
 22. [ ] Aprender inglés con IA gratis — ~18k
 23. [ ] NotebookLM: el cuaderno de IA de Google para estudiar
 24. [ ] Gemini Deep Research: investiga cualquier tema en minutos
@@ -56,7 +56,7 @@ Formato sugerido: **L** = vídeo largo, **S** = Short, **Q** = «¿qué pasaría
 39. [x] Apple estuvo a 90 días de la quiebra: el regreso de Steve Jobs — `48-apple-90-dias-quiebra`
 40. [ ] Samsung: empezó vendiendo pescado seco
 41. [x] Sony contra Nintendo: la traición que creó la PlayStation — `56-playstation-traicion-nintendo`
-42. [ ] Kodak inventó la cámara digital… y la escondió
+42. [x] Kodak inventó la cámara digital… y la escondió — `64-kodak-camara-digital`
 43. [ ] La historia de Google: del garaje a la IA
 44. [ ] BlackBerry: del móvil de los presidentes a desaparecer
 45. [ ] Voyager 1: la nave que sigue hablándonos desde fuera del sistema solar — ~24k, tendencia 8,6 M

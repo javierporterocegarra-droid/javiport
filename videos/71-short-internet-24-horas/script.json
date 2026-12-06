@@ -1,0 +1,104 @@
+{
+  "topic": "Qué pasaría si internet se apagara 24 horas: pagos, trabajo, comunicaciones; por qué es improbable",
+  "title": "¿Qué pasaría si internet se apagara 24 horas? #Shorts",
+  "description": "Si internet se apagara un día entero, fallarían muchos pagos con tarjeta, el trabajo en la nube, la mensajería y hasta algunos servicios de emergencia. Un apagón mundial es muy improbable porque internet tiene miles de rutas y cientos de cables, pero los apagones parciales sí ocurren.\n\nMás «¿qué pasaría si…?» con datos en la lista del canal.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "que pasaria si",
+    "internet",
+    "apagon de internet",
+    "cables submarinos",
+    "curiosidades tecnologia",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#QuéPasaríaSi",
+    "#Internet",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Qué sería lo primero que echarías de menos sin internet? 👇",
+  "sources": [
+    "https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx",
+    "https://blog.telegeography.com/how-many-submarine-cables-are-there-anyway"
+  ],
+  "publish_at": "2027-01-03T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Gancho",
+      "narration": "Imagina que mañana internet se apaga veinticuatro horas en todo el mundo.",
+      "visual_query": "earth night",
+      "card": {
+        "layout": "title",
+        "heading": "24 horas sin internet",
+        "items": [
+          "En todo el mundo"
+        ],
+        "icon": "🌐"
+      }
+    },
+    {
+      "section": "Primero",
+      "narration": "Lo primero: muchos pagos con tarjeta y en apps fallan. El efectivo vuelve a mandar.",
+      "visual_query": "cash",
+      "card": {
+        "layout": "title",
+        "heading": "Vuelve el efectivo",
+        "items": [
+          "Los pagos fallan"
+        ],
+        "icon": "💶"
+      }
+    },
+    {
+      "section": "Después",
+      "narration": "Después: el trabajo en la nube se para, la mensajería desaparece y muchas fábricas y transportes se retrasan.",
+      "visual_query": "office stopped",
+      "card": {
+        "layout": "bullets",
+        "heading": "Se para",
+        "items": [
+          "Trabajo en la nube",
+          "Mensajería",
+          "Logística"
+        ],
+        "icon": "⛔"
+      }
+    },
+    {
+      "section": "Improbable",
+      "narration": "¿Puede pasar? Es muy improbable: internet tiene miles de rutas y cientos de cables submarinos. Pero los apagones parciales sí ocurren.",
+      "visual_query": "submarine cable",
+      "card": {
+        "layout": "number",
+        "heading": "~570",
+        "items": [
+          "Cables submarinos"
+        ],
+        "icon": "🛟"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Por eso conviene tener efectivo y mapas sin conexión. Más qué pasaría si, en el canal.",
+      "visual_query": "map cash",
+      "card": {
+        "layout": "title",
+        "heading": "Tu plan B",
+        "items": [
+          "Efectivo y mapas"
+        ],
+        "icon": "🧰"
+      }
+    }
+  ],
+  "playlists": [
+    "quepasaria"
+  ]
+}

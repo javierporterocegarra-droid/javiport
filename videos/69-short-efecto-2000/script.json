@@ -1,0 +1,101 @@
+{
+  "topic": "El efecto 2000: el error de los años con dos cifras que obligó a revisar millones de programas antes de la Nochevieja de 1999",
+  "title": "El error que casi arruina la Nochevieja de 1999 #Shorts",
+  "description": "Durante décadas, muchos programas guardaban el año con solo dos cifras para ahorrar memoria: 99 en lugar de 1999. Al llegar al año 2000, «00» podía interpretarse como 1900. Empresas y gobiernos de todo el mundo revisaron y corrigieron sus sistemas, y la Nochevieja de 1999 pasó con muy pocos problemas.\n\nSuscríbete a TecnoHistoria para más trucos e historias de tecnología.",
+  "tags": [
+    "efecto 2000",
+    "y2k",
+    "nochevieja",
+    "historia de la informatica",
+    "curiosidades tecnologia",
+    "tecnohistoria",
+    "shorts"
+  ],
+  "hashtags": [
+    "#Efecto2000",
+    "#Nochevieja",
+    "#Shorts"
+  ],
+  "thumbnail_text": "",
+  "thumbnail_badge": "",
+  "thumbnail_icon": "",
+  "thumbnail_photo": "",
+  "thumbnail_query": "",
+  "pinned_comment": "¿Recuerdas la Nochevieja de 1999? ¿Tenías miedo al efecto 2000? 👇",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Year_2000_problem"
+  ],
+  "publish_at": "2026-12-31T13:00:00",
+  "tz": "Europe/Madrid",
+  "format": "short",
+  "scenes": [
+    {
+      "section": "Giro",
+      "narration": "Hace veintisiete años, el mundo temía que esta noche los ordenadores se volvieran locos.",
+      "visual_query": "fireworks",
+      "card": {
+        "layout": "title",
+        "heading": "Nochevieja de 1999",
+        "items": [
+          "El miedo al efecto 2000"
+        ],
+        "icon": "🎆"
+      }
+    },
+    {
+      "section": "El error",
+      "narration": "Para ahorrar memoria, muchos programas guardaban el año con dos cifras: noventa y nueve en vez de mil novecientos noventa y nueve.",
+      "visual_query": "old computer",
+      "card": {
+        "layout": "number",
+        "heading": "99",
+        "items": [
+          "En vez de 1999"
+        ],
+        "icon": "💾"
+      }
+    },
+    {
+      "section": "El riesgo",
+      "narration": "Al llegar el dos mil, el doble cero podía leerse como mil novecientos. Cuentas, nóminas o fechas de vencimiento podían fallar.",
+      "visual_query": "calendar 2000",
+      "card": {
+        "layout": "title",
+        "heading": "00 = ¿1900?",
+        "items": [
+          "El gran riesgo"
+        ],
+        "icon": "⚠️"
+      }
+    },
+    {
+      "section": "La solución",
+      "narration": "Empresas y gobiernos de todo el mundo pasaron años revisando y corrigiendo millones de líneas de código.",
+      "visual_query": "programmers office",
+      "card": {
+        "layout": "title",
+        "heading": "Años de trabajo",
+        "items": [
+          "Millones de líneas"
+        ],
+        "icon": "👨‍💻"
+      }
+    },
+    {
+      "section": "Cierre",
+      "narration": "Por eso aquella noche apenas pasó nada. No fue un bulo: fue un problema bien resuelto. ¡Feliz año nuevo!",
+      "visual_query": "champagne celebration",
+      "card": {
+        "layout": "quote",
+        "heading": "Un problema bien resuelto",
+        "items": [
+          "¡Feliz año!"
+        ],
+        "icon": "🥂"
+      }
+    }
+  ],
+  "playlists": [
+    "historias"
+  ]
+}
